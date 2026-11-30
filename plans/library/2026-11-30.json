@@ -1,0 +1,1693 @@
+{
+  "version": 1,
+  "date": "2026-11-30",
+  "dayKey": "tomorrow",
+  "slot": "evening",
+  "slots": [
+    "evening"
+  ],
+  "generatedAt": "2026-11-30T00:31:09.714Z",
+  "model": "gemini-2.5-flash",
+  "conditions": "Monday brings partly sunny skies with a high near 39F and light winds. Expect firm snow early due to overnight melt-freeze, transitioning to corn snow midday and slushy conditions in the afternoon. Early-season conditions mean caution is advised for unmarked obstacles, but recent snowfall has softened the mountain, especially in sheltered areas.",
+  "watchOut": "Be aware of early-season conditions with potential objects at or below the snow surface, especially off groomed runs.",
+  "sources": {
+    "snowbird": "ok",
+    "snotel": "ok",
+    "nws": "ok",
+    "nwsHourly": "ok",
+    "nwsAlerts": "ok",
+    "outlook": "ok",
+    "avyApi": "ok",
+    "uac": "ok",
+    "road": "ok",
+    "webcams": "ok",
+    "parkingMap": "ok",
+    "trailMap": "ok"
+  },
+  "problems": [
+    "cruiser|morning|ski: dropped lap, \"Big Emma\" is not a Gadzoom run",
+    "cruiser|morning|ski: dropped lap, \"Big Emma\" is not a Gadzoom run",
+    "cruiser|morning|snowboard: dropped lap, \"Big Emma\" is not a Gadzoom run",
+    "cruiser|morning|snowboard: dropped lap, \"Big Emma\" is not a Gadzoom run",
+    "duplicate cruiser|morning|ski",
+    "duplicate cruiser|morning|snowboard",
+    "cruiser|midday|ski: dropped lap, \"Big Emma\" is not a Gadzoom run",
+    "cruiser|midday|ski: dropped lap, \"Big Emma\" is not a Gadzoom run",
+    "cruiser|midday|snowboard: dropped lap, \"Big Emma\" is not a Gadzoom run",
+    "cruiser|midday|snowboard: dropped lap, \"Big Emma\" is not a Gadzoom run",
+    "duplicate cruiser|midday|ski",
+    "duplicate cruiser|midday|snowboard",
+    "cruiser|afternoon|ski: dropped lap, \"Big Emma\" is not a Gadzoom run",
+    "cruiser|afternoon|ski: dropped lap, \"Big Emma\" is not a Gadzoom run",
+    "cruiser|afternoon|snowboard: dropped lap, \"Big Emma\" is not a Gadzoom run",
+    "cruiser|afternoon|snowboard: dropped lap, \"Big Emma\" is not a Gadzoom run",
+    "duplicate cruiser|afternoon|ski",
+    "duplicate cruiser|afternoon|snowboard",
+    "duplicate advanced|morning|ski",
+    "duplicate advanced|morning|snowboard",
+    "duplicate advanced|midday|ski",
+    "duplicate advanced|midday|snowboard",
+    "duplicate advanced|afternoon|ski",
+    "duplicate advanced|afternoon|snowboard"
+  ],
+  "variants": [
+    {
+      "level": "learning",
+      "window": "morning",
+      "ride": "ski",
+      "why": "Focus on consistent progression on the softening groomers of Wilbere, building confidence on easy terrain.",
+      "laps": [
+        {
+          "lift": "wilbere",
+          "runs": "easy groomers under Wilbere",
+          "terrain": [
+            "groomers"
+          ],
+          "note": "warm-up on firming snow"
+        },
+        {
+          "lift": "wilbere",
+          "runs": "easy groomers under Wilbere",
+          "terrain": [
+            "groomers"
+          ]
+        },
+        {
+          "lift": "wilbere",
+          "runs": "easy groomers under Wilbere",
+          "terrain": [
+            "groomers"
+          ]
+        },
+        {
+          "lift": "wilbere",
+          "runs": "easy groomers under Wilbere",
+          "terrain": [
+            "groomers"
+          ]
+        },
+        {
+          "lift": "wilbere",
+          "runs": "easy groomers under Wilbere",
+          "terrain": [
+            "groomers"
+          ]
+        },
+        {
+          "lift": "wilbere",
+          "runs": "easy groomers under Wilbere",
+          "terrain": [
+            "groomers"
+          ]
+        },
+        {
+          "lift": "wilbere",
+          "runs": "easy groomers under Wilbere",
+          "terrain": [
+            "groomers"
+          ]
+        },
+        {
+          "lift": "wilbere",
+          "runs": "easy groomers under Wilbere",
+          "terrain": [
+            "groomers"
+          ]
+        }
+      ],
+      "alternates": [
+        {
+          "lift": "wilbere",
+          "runs": "Wilbere Ridge",
+          "terrain": [
+            "groomers"
+          ],
+          "note": "slightly varied pitch"
+        },
+        {
+          "lift": "wilbere",
+          "runs": "Wilbere Face",
+          "terrain": [
+            "groomers"
+          ],
+          "note": "consistent pitch"
+        },
+        {
+          "lift": "wilbere",
+          "runs": "easy groomers under Wilbere",
+          "terrain": [
+            "groomers"
+          ],
+          "note": "practice turns"
+        }
+      ],
+      "source": "model"
+    },
+    {
+      "level": "learning",
+      "window": "morning",
+      "ride": "snowboard",
+      "why": "Focus on consistent progression on the softening groomers of Wilbere, building confidence on easy terrain.",
+      "laps": [
+        {
+          "lift": "wilbere",
+          "runs": "easy groomers under Wilbere",
+          "terrain": [
+            "groomers"
+          ],
+          "note": "warm-up on firming snow"
+        },
+        {
+          "lift": "wilbere",
+          "runs": "easy groomers under Wilbere",
+          "terrain": [
+            "groomers"
+          ]
+        },
+        {
+          "lift": "wilbere",
+          "runs": "easy groomers under Wilbere",
+          "terrain": [
+            "groomers"
+          ]
+        },
+        {
+          "lift": "wilbere",
+          "runs": "easy groomers under Wilbere",
+          "terrain": [
+            "groomers"
+          ]
+        },
+        {
+          "lift": "wilbere",
+          "runs": "easy groomers under Wilbere",
+          "terrain": [
+            "groomers"
+          ]
+        },
+        {
+          "lift": "wilbere",
+          "runs": "easy groomers under Wilbere",
+          "terrain": [
+            "groomers"
+          ]
+        },
+        {
+          "lift": "wilbere",
+          "runs": "easy groomers under Wilbere",
+          "terrain": [
+            "groomers"
+          ]
+        },
+        {
+          "lift": "wilbere",
+          "runs": "easy groomers under Wilbere",
+          "terrain": [
+            "groomers"
+          ]
+        }
+      ],
+      "alternates": [
+        {
+          "lift": "wilbere",
+          "runs": "Wilbere Ridge",
+          "terrain": [
+            "groomers"
+          ],
+          "note": "slightly varied pitch"
+        },
+        {
+          "lift": "wilbere",
+          "runs": "Wilbere Face",
+          "terrain": [
+            "groomers"
+          ],
+          "note": "consistent pitch"
+        },
+        {
+          "lift": "wilbere",
+          "runs": "easy groomers under Wilbere",
+          "terrain": [
+            "groomers"
+          ],
+          "note": "practice turns"
+        }
+      ],
+      "source": "model"
+    },
+    {
+      "level": "learning",
+      "window": "midday",
+      "ride": "ski",
+      "why": "Enjoy the corn snow on Wilbere's easy groomers as it softens further, providing forgiving conditions for learning.",
+      "laps": [
+        {
+          "lift": "wilbere",
+          "runs": "easy groomers under Wilbere",
+          "terrain": [
+            "groomers"
+          ],
+          "note": "corn snow developing"
+        },
+        {
+          "lift": "wilbere",
+          "runs": "easy groomers under Wilbere",
+          "terrain": [
+            "groomers"
+          ]
+        },
+        {
+          "lift": "wilbere",
+          "runs": "easy groomers under Wilbere",
+          "terrain": [
+            "groomers"
+          ]
+        },
+        {
+          "lift": "wilbere",
+          "runs": "easy groomers under Wilbere",
+          "terrain": [
+            "groomers"
+          ]
+        },
+        {
+          "lift": "wilbere",
+          "runs": "easy groomers under Wilbere",
+          "terrain": [
+            "groomers"
+          ]
+        },
+        {
+          "lift": "wilbere",
+          "runs": "easy groomers under Wilbere",
+          "terrain": [
+            "groomers"
+          ]
+        },
+        {
+          "lift": "wilbere",
+          "runs": "easy groomers under Wilbere",
+          "terrain": [
+            "groomers"
+          ]
+        },
+        {
+          "lift": "wilbere",
+          "runs": "easy groomers under Wilbere",
+          "terrain": [
+            "groomers"
+          ]
+        }
+      ],
+      "alternates": [
+        {
+          "lift": "wilbere",
+          "runs": "Wilbere Ridge",
+          "terrain": [
+            "groomers"
+          ],
+          "note": "slightly varied pitch"
+        },
+        {
+          "lift": "wilbere",
+          "runs": "Wilbere Face",
+          "terrain": [
+            "groomers"
+          ],
+          "note": "consistent pitch"
+        },
+        {
+          "lift": "wilbere",
+          "runs": "easy groomers under Wilbere",
+          "terrain": [
+            "groomers"
+          ],
+          "note": "practice turns"
+        }
+      ],
+      "source": "model"
+    },
+    {
+      "level": "learning",
+      "window": "midday",
+      "ride": "snowboard",
+      "why": "Enjoy the corn snow on Wilbere's easy groomers as it softens further, providing forgiving conditions for learning.",
+      "laps": [
+        {
+          "lift": "wilbere",
+          "runs": "easy groomers under Wilbere",
+          "terrain": [
+            "groomers"
+          ],
+          "note": "corn snow developing"
+        },
+        {
+          "lift": "wilbere",
+          "runs": "easy groomers under Wilbere",
+          "terrain": [
+            "groomers"
+          ]
+        },
+        {
+          "lift": "wilbere",
+          "runs": "easy groomers under Wilbere",
+          "terrain": [
+            "groomers"
+          ]
+        },
+        {
+          "lift": "wilbere",
+          "runs": "easy groomers under Wilbere",
+          "terrain": [
+            "groomers"
+          ]
+        },
+        {
+          "lift": "wilbere",
+          "runs": "easy groomers under Wilbere",
+          "terrain": [
+            "groomers"
+          ]
+        },
+        {
+          "lift": "wilbere",
+          "runs": "easy groomers under Wilbere",
+          "terrain": [
+            "groomers"
+          ]
+        },
+        {
+          "lift": "wilbere",
+          "runs": "easy groomers under Wilbere",
+          "terrain": [
+            "groomers"
+          ]
+        },
+        {
+          "lift": "wilbere",
+          "runs": "easy groomers under Wilbere",
+          "terrain": [
+            "groomers"
+          ]
+        }
+      ],
+      "alternates": [
+        {
+          "lift": "wilbere",
+          "runs": "Wilbere Ridge",
+          "terrain": [
+            "groomers"
+          ],
+          "note": "slightly varied pitch"
+        },
+        {
+          "lift": "wilbere",
+          "runs": "Wilbere Face",
+          "terrain": [
+            "groomers"
+          ],
+          "note": "consistent pitch"
+        },
+        {
+          "lift": "wilbere",
+          "runs": "easy groomers under Wilbere",
+          "terrain": [
+            "groomers"
+          ],
+          "note": "practice turns"
+        }
+      ],
+      "source": "model"
+    },
+    {
+      "level": "learning",
+      "window": "afternoon",
+      "ride": "ski",
+      "why": "Make the most of the soft, forgiving snow on Wilbere's groomers before lifts close, ideal for building confidence.",
+      "laps": [
+        {
+          "lift": "wilbere",
+          "runs": "easy groomers under Wilbere",
+          "terrain": [
+            "groomers"
+          ],
+          "note": "slushy late snow"
+        },
+        {
+          "lift": "wilbere",
+          "runs": "easy groomers under Wilbere",
+          "terrain": [
+            "groomers"
+          ]
+        },
+        {
+          "lift": "wilbere",
+          "runs": "easy groomers under Wilbere",
+          "terrain": [
+            "groomers"
+          ]
+        },
+        {
+          "lift": "wilbere",
+          "runs": "easy groomers under Wilbere",
+          "terrain": [
+            "groomers"
+          ]
+        },
+        {
+          "lift": "wilbere",
+          "runs": "easy groomers under Wilbere",
+          "terrain": [
+            "groomers"
+          ]
+        },
+        {
+          "lift": "wilbere",
+          "runs": "easy groomers under Wilbere",
+          "terrain": [
+            "groomers"
+          ]
+        },
+        {
+          "lift": "wilbere",
+          "runs": "easy groomers under Wilbere",
+          "terrain": [
+            "groomers"
+          ]
+        },
+        {
+          "lift": "wilbere",
+          "runs": "easy groomers under Wilbere",
+          "terrain": [
+            "groomers"
+          ]
+        }
+      ],
+      "alternates": [
+        {
+          "lift": "wilbere",
+          "runs": "Wilbere Ridge",
+          "terrain": [
+            "groomers"
+          ],
+          "note": "slightly varied pitch"
+        },
+        {
+          "lift": "wilbere",
+          "runs": "Wilbere Face",
+          "terrain": [
+            "groomers"
+          ],
+          "note": "consistent pitch"
+        },
+        {
+          "lift": "wilbere",
+          "runs": "easy groomers under Wilbere",
+          "terrain": [
+            "groomers"
+          ],
+          "note": "practice turns"
+        }
+      ],
+      "source": "model"
+    },
+    {
+      "level": "learning",
+      "window": "afternoon",
+      "ride": "snowboard",
+      "why": "Make the most of the soft, forgiving snow on Wilbere's groomers before lifts close, ideal for building confidence.",
+      "laps": [
+        {
+          "lift": "wilbere",
+          "runs": "easy groomers under Wilbere",
+          "terrain": [
+            "groomers"
+          ],
+          "note": "slushy late snow"
+        },
+        {
+          "lift": "wilbere",
+          "runs": "easy groomers under Wilbere",
+          "terrain": [
+            "groomers"
+          ]
+        },
+        {
+          "lift": "wilbere",
+          "runs": "easy groomers under Wilbere",
+          "terrain": [
+            "groomers"
+          ]
+        },
+        {
+          "lift": "wilbere",
+          "runs": "easy groomers under Wilbere",
+          "terrain": [
+            "groomers"
+          ]
+        },
+        {
+          "lift": "wilbere",
+          "runs": "easy groomers under Wilbere",
+          "terrain": [
+            "groomers"
+          ]
+        },
+        {
+          "lift": "wilbere",
+          "runs": "easy groomers under Wilbere",
+          "terrain": [
+            "groomers"
+          ]
+        },
+        {
+          "lift": "wilbere",
+          "runs": "easy groomers under Wilbere",
+          "terrain": [
+            "groomers"
+          ]
+        },
+        {
+          "lift": "wilbere",
+          "runs": "easy groomers under Wilbere",
+          "terrain": [
+            "groomers"
+          ]
+        }
+      ],
+      "alternates": [
+        {
+          "lift": "wilbere",
+          "runs": "Wilbere Ridge",
+          "terrain": [
+            "groomers"
+          ],
+          "note": "slightly varied pitch"
+        },
+        {
+          "lift": "wilbere",
+          "runs": "Wilbere Face",
+          "terrain": [
+            "groomers"
+          ],
+          "note": "consistent pitch"
+        },
+        {
+          "lift": "wilbere",
+          "runs": "easy groomers under Wilbere",
+          "terrain": [
+            "groomers"
+          ],
+          "note": "practice turns"
+        }
+      ],
+      "source": "model"
+    },
+    {
+      "level": "cruiser",
+      "window": "morning",
+      "ride": "ski",
+      "why": "Start on firm groomers under Gadzoom, then explore Wilbere as the sun softens the snow, enjoying varied blue terrain.",
+      "laps": [
+        {
+          "lift": "gadzoom",
+          "runs": "blue groomers under Gadzoom",
+          "terrain": [
+            "groomers"
+          ],
+          "note": "firm early snow"
+        },
+        {
+          "lift": "gadzoom",
+          "runs": "Chip's Run (upper section)",
+          "terrain": [
+            "groomers"
+          ]
+        },
+        {
+          "lift": "wilbere",
+          "runs": "Wilbere Ridge",
+          "terrain": [
+            "groomers"
+          ],
+          "note": "softening with sun"
+        },
+        {
+          "lift": "wilbere",
+          "runs": "Wilbere Face",
+          "terrain": [
+            "groomers"
+          ]
+        },
+        {
+          "lift": "gadzoom",
+          "runs": "blue groomers under Gadzoom",
+          "terrain": [
+            "groomers"
+          ]
+        },
+        {
+          "lift": "wilbere",
+          "runs": "Wilbere Ridge",
+          "terrain": [
+            "groomers"
+          ]
+        }
+      ],
+      "alternates": [
+        {
+          "lift": "gadzoom",
+          "runs": "blue groomers near Gadzoom",
+          "terrain": [
+            "groomers",
+            "moguls"
+          ],
+          "note": "explore varied terrain"
+        },
+        {
+          "lift": "wilbere",
+          "runs": "Wilbere Face",
+          "terrain": [
+            "groomers"
+          ],
+          "note": "consistent pitch"
+        },
+        {
+          "lift": "gadzoom",
+          "runs": "Chip's Run (lower section)",
+          "terrain": [
+            "groomers"
+          ],
+          "note": "long descent"
+        }
+      ],
+      "source": "model"
+    },
+    {
+      "level": "cruiser",
+      "window": "morning",
+      "ride": "snowboard",
+      "why": "Prioritize consistent fall lines on Gadzoom and Wilbere, avoiding flats, as groomers soften for enjoyable carving.",
+      "laps": [
+        {
+          "lift": "gadzoom",
+          "runs": "blue groomers under Gadzoom",
+          "terrain": [
+            "groomers"
+          ],
+          "note": "firm early snow"
+        },
+        {
+          "lift": "gadzoom",
+          "runs": "Chip's Run (upper section)",
+          "terrain": [
+            "groomers"
+          ]
+        },
+        {
+          "lift": "wilbere",
+          "runs": "Wilbere Ridge",
+          "terrain": [
+            "groomers"
+          ],
+          "note": "softening with sun"
+        },
+        {
+          "lift": "wilbere",
+          "runs": "Wilbere Face",
+          "terrain": [
+            "groomers"
+          ]
+        },
+        {
+          "lift": "gadzoom",
+          "runs": "blue groomers under Gadzoom",
+          "terrain": [
+            "groomers"
+          ]
+        },
+        {
+          "lift": "wilbere",
+          "runs": "Wilbere Ridge",
+          "terrain": [
+            "groomers"
+          ]
+        }
+      ],
+      "alternates": [
+        {
+          "lift": "gadzoom",
+          "runs": "blue groomers near Gadzoom",
+          "terrain": [
+            "groomers",
+            "moguls"
+          ],
+          "note": "explore varied terrain"
+        },
+        {
+          "lift": "wilbere",
+          "runs": "Wilbere Face",
+          "terrain": [
+            "groomers"
+          ],
+          "note": "consistent pitch"
+        },
+        {
+          "lift": "gadzoom",
+          "runs": "Chip's Run (lower section)",
+          "terrain": [
+            "groomers"
+          ],
+          "note": "long descent"
+        }
+      ],
+      "source": "model"
+    },
+    {
+      "level": "cruiser",
+      "window": "midday",
+      "ride": "ski",
+      "why": "Ski the corn snow on Gadzoom and Wilbere, focusing on sun-softened groomers for enjoyable, forgiving conditions.",
+      "laps": [
+        {
+          "lift": "gadzoom",
+          "runs": "blue groomers under Gadzoom",
+          "terrain": [
+            "groomers"
+          ]
+        },
+        {
+          "lift": "wilbere",
+          "runs": "Wilbere Face",
+          "terrain": [
+            "groomers"
+          ]
+        },
+        {
+          "lift": "wilbere",
+          "runs": "Wilbere Ridge",
+          "terrain": [
+            "groomers"
+          ]
+        },
+        {
+          "lift": "gadzoom",
+          "runs": "Chip's Run (upper section)",
+          "terrain": [
+            "groomers"
+          ]
+        },
+        {
+          "lift": "wilbere",
+          "runs": "Wilbere Face",
+          "terrain": [
+            "groomers"
+          ]
+        },
+        {
+          "lift": "gadzoom",
+          "runs": "blue groomers under Gadzoom",
+          "terrain": [
+            "groomers"
+          ]
+        }
+      ],
+      "alternates": [
+        {
+          "lift": "gadzoom",
+          "runs": "blue groomers near Gadzoom",
+          "terrain": [
+            "groomers",
+            "moguls"
+          ],
+          "note": "explore varied terrain"
+        },
+        {
+          "lift": "wilbere",
+          "runs": "Wilbere Ridge",
+          "terrain": [
+            "groomers"
+          ],
+          "note": "consistent pitch"
+        },
+        {
+          "lift": "gadzoom",
+          "runs": "Chip's Run (lower section)",
+          "terrain": [
+            "groomers"
+          ],
+          "note": "long descent"
+        }
+      ],
+      "source": "model"
+    },
+    {
+      "level": "cruiser",
+      "window": "midday",
+      "ride": "snowboard",
+      "why": "Maximize laps on Gadzoom and Wilbere, enjoying the soft, forgiving corn snow without flats for smooth riding.",
+      "laps": [
+        {
+          "lift": "gadzoom",
+          "runs": "blue groomers under Gadzoom",
+          "terrain": [
+            "groomers"
+          ]
+        },
+        {
+          "lift": "wilbere",
+          "runs": "Wilbere Face",
+          "terrain": [
+            "groomers"
+          ]
+        },
+        {
+          "lift": "wilbere",
+          "runs": "Wilbere Ridge",
+          "terrain": [
+            "groomers"
+          ]
+        },
+        {
+          "lift": "gadzoom",
+          "runs": "Chip's Run (upper section)",
+          "terrain": [
+            "groomers"
+          ]
+        },
+        {
+          "lift": "wilbere",
+          "runs": "Wilbere Face",
+          "terrain": [
+            "groomers"
+          ]
+        },
+        {
+          "lift": "gadzoom",
+          "runs": "blue groomers under Gadzoom",
+          "terrain": [
+            "groomers"
+          ]
+        }
+      ],
+      "alternates": [
+        {
+          "lift": "gadzoom",
+          "runs": "blue groomers near Gadzoom",
+          "terrain": [
+            "groomers",
+            "moguls"
+          ],
+          "note": "explore varied terrain"
+        },
+        {
+          "lift": "wilbere",
+          "runs": "Wilbere Ridge",
+          "terrain": [
+            "groomers"
+          ],
+          "note": "consistent pitch"
+        },
+        {
+          "lift": "gadzoom",
+          "runs": "Chip's Run (lower section)",
+          "terrain": [
+            "groomers"
+          ],
+          "note": "long descent"
+        }
+      ],
+      "source": "model"
+    },
+    {
+      "level": "cruiser",
+      "window": "afternoon",
+      "ride": "ski",
+      "why": "Take advantage of the softest snow of the day on Gadzoom and Wilbere, ending near the base with forgiving conditions.",
+      "laps": [
+        {
+          "lift": "wilbere",
+          "runs": "Wilbere Face",
+          "terrain": [
+            "groomers"
+          ]
+        },
+        {
+          "lift": "gadzoom",
+          "runs": "blue groomers under Gadzoom",
+          "terrain": [
+            "groomers"
+          ]
+        },
+        {
+          "lift": "wilbere",
+          "runs": "Wilbere Ridge",
+          "terrain": [
+            "groomers"
+          ]
+        },
+        {
+          "lift": "wilbere",
+          "runs": "Wilbere Face",
+          "terrain": [
+            "groomers"
+          ]
+        },
+        {
+          "lift": "gadzoom",
+          "runs": "blue groomers under Gadzoom",
+          "terrain": [
+            "groomers"
+          ]
+        },
+        {
+          "lift": "wilbere",
+          "runs": "Wilbere Ridge",
+          "terrain": [
+            "groomers"
+          ]
+        }
+      ],
+      "alternates": [
+        {
+          "lift": "gadzoom",
+          "runs": "blue groomers near Gadzoom",
+          "terrain": [
+            "groomers",
+            "moguls"
+          ],
+          "note": "explore varied terrain"
+        },
+        {
+          "lift": "wilbere",
+          "runs": "Wilbere Ridge",
+          "terrain": [
+            "groomers"
+          ],
+          "note": "consistent pitch"
+        },
+        {
+          "lift": "gadzoom",
+          "runs": "Chip's Run (lower section)",
+          "terrain": [
+            "groomers"
+          ],
+          "note": "long descent"
+        }
+      ],
+      "source": "model"
+    },
+    {
+      "level": "cruiser",
+      "window": "afternoon",
+      "ride": "snowboard",
+      "why": "Enjoy the soft, forgiving snow on Gadzoom and Wilbere, focusing on consistent descents to the base for easy riding.",
+      "laps": [
+        {
+          "lift": "wilbere",
+          "runs": "Wilbere Face",
+          "terrain": [
+            "groomers"
+          ]
+        },
+        {
+          "lift": "gadzoom",
+          "runs": "blue groomers under Gadzoom",
+          "terrain": [
+            "groomers"
+          ]
+        },
+        {
+          "lift": "wilbere",
+          "runs": "Wilbere Ridge",
+          "terrain": [
+            "groomers"
+          ]
+        },
+        {
+          "lift": "wilbere",
+          "runs": "Wilbere Face",
+          "terrain": [
+            "groomers"
+          ]
+        },
+        {
+          "lift": "gadzoom",
+          "runs": "blue groomers under Gadzoom",
+          "terrain": [
+            "groomers"
+          ]
+        },
+        {
+          "lift": "wilbere",
+          "runs": "Wilbere Ridge",
+          "terrain": [
+            "groomers"
+          ]
+        }
+      ],
+      "alternates": [
+        {
+          "lift": "gadzoom",
+          "runs": "blue groomers near Gadzoom",
+          "terrain": [
+            "groomers",
+            "moguls"
+          ],
+          "note": "explore varied terrain"
+        },
+        {
+          "lift": "wilbere",
+          "runs": "Wilbere Ridge",
+          "terrain": [
+            "groomers"
+          ],
+          "note": "consistent pitch"
+        },
+        {
+          "lift": "gadzoom",
+          "runs": "Chip's Run (lower section)",
+          "terrain": [
+            "groomers"
+          ],
+          "note": "long descent"
+        }
+      ],
+      "source": "model"
+    },
+    {
+      "level": "advanced",
+      "window": "morning",
+      "ride": "ski",
+      "why": "Seek out fresh tracks in sheltered areas under Little Cloud and Gadzoom, enjoying firm snow before it softens.",
+      "laps": [
+        {
+          "lift": "gadzoom",
+          "runs": "Primrose Path",
+          "terrain": [
+            "groomers",
+            "steeps"
+          ],
+          "note": "warm-up on firm snow"
+        },
+        {
+          "lift": "littlecloud",
+          "runs": "Regulator Johnson",
+          "terrain": [
+            "steeps",
+            "moguls"
+          ],
+          "note": "upper mountain fresh tracks"
+        },
+        {
+          "lift": "littlecloud",
+          "runs": "Silver Fox",
+          "terrain": [
+            "steeps",
+            "moguls"
+          ]
+        },
+        {
+          "lift": "gadzoom",
+          "runs": "Peruvian Gulch (upper)",
+          "terrain": [
+            "steeps",
+            "groomers"
+          ]
+        },
+        {
+          "lift": "littlecloud",
+          "runs": "Great Scott",
+          "terrain": [
+            "steeps",
+            "bowls"
+          ]
+        },
+        {
+          "lift": "littlecloud",
+          "runs": "Regulator Johnson",
+          "terrain": [
+            "steeps",
+            "moguls"
+          ]
+        },
+        {
+          "lift": "gadzoom",
+          "runs": "trees near Gadzoom",
+          "terrain": [
+            "trees",
+            "moguls"
+          ]
+        },
+        {
+          "lift": "gadzoom",
+          "runs": "Primrose Path",
+          "terrain": [
+            "groomers",
+            "steeps"
+          ]
+        }
+      ],
+      "alternates": [
+        {
+          "lift": "littlecloud",
+          "runs": "bowls under Little Cloud",
+          "terrain": [
+            "bowls",
+            "steeps"
+          ],
+          "note": "explore open terrain"
+        },
+        {
+          "lift": "gadzoom",
+          "runs": "moguls under Gadzoom",
+          "terrain": [
+            "moguls"
+          ],
+          "note": "challenging bumps"
+        },
+        {
+          "lift": "littlecloud",
+          "runs": "Silver Fox",
+          "terrain": [
+            "steeps",
+            "trees"
+          ],
+          "note": "technical descent"
+        }
+      ],
+      "source": "model"
+    },
+    {
+      "level": "advanced",
+      "window": "morning",
+      "ride": "snowboard",
+      "why": "Prioritize fall-line descents and fresh snow in upper Gad Valley, avoiding traverses, as conditions firm to soft.",
+      "laps": [
+        {
+          "lift": "gadzoom",
+          "runs": "Primrose Path",
+          "terrain": [
+            "groomers",
+            "steeps"
+          ],
+          "note": "warm-up on firm snow"
+        },
+        {
+          "lift": "littlecloud",
+          "runs": "Regulator Johnson",
+          "terrain": [
+            "steeps",
+            "moguls"
+          ],
+          "note": "upper mountain fresh tracks"
+        },
+        {
+          "lift": "littlecloud",
+          "runs": "Silver Fox",
+          "terrain": [
+            "steeps",
+            "moguls"
+          ]
+        },
+        {
+          "lift": "gadzoom",
+          "runs": "Peruvian Gulch (upper)",
+          "terrain": [
+            "steeps",
+            "groomers"
+          ]
+        },
+        {
+          "lift": "littlecloud",
+          "runs": "Great Scott",
+          "terrain": [
+            "steeps",
+            "bowls"
+          ]
+        },
+        {
+          "lift": "littlecloud",
+          "runs": "Regulator Johnson",
+          "terrain": [
+            "steeps",
+            "moguls"
+          ]
+        },
+        {
+          "lift": "gadzoom",
+          "runs": "trees near Gadzoom",
+          "terrain": [
+            "trees",
+            "moguls"
+          ]
+        },
+        {
+          "lift": "gadzoom",
+          "runs": "Primrose Path",
+          "terrain": [
+            "groomers",
+            "steeps"
+          ]
+        }
+      ],
+      "alternates": [
+        {
+          "lift": "littlecloud",
+          "runs": "bowls under Little Cloud",
+          "terrain": [
+            "bowls",
+            "steeps"
+          ],
+          "note": "explore open terrain"
+        },
+        {
+          "lift": "gadzoom",
+          "runs": "moguls under Gadzoom",
+          "terrain": [
+            "moguls"
+          ],
+          "note": "challenging bumps"
+        },
+        {
+          "lift": "littlecloud",
+          "runs": "Silver Fox",
+          "terrain": [
+            "steeps",
+            "trees"
+          ],
+          "note": "technical descent"
+        }
+      ],
+      "source": "model"
+    },
+    {
+      "level": "advanced",
+      "window": "midday",
+      "ride": "ski",
+      "why": "Enjoy the softening snow on Little Cloud and Gadzoom's steeps and moguls, seeking out varied terrain as corn snow develops.",
+      "laps": [
+        {
+          "lift": "littlecloud",
+          "runs": "Regulator Johnson",
+          "terrain": [
+            "steeps",
+            "moguls"
+          ],
+          "note": "corn snow developing"
+        },
+        {
+          "lift": "littlecloud",
+          "runs": "Silver Fox",
+          "terrain": [
+            "steeps",
+            "moguls"
+          ]
+        },
+        {
+          "lift": "gadzoom",
+          "runs": "Primrose Path",
+          "terrain": [
+            "groomers",
+            "steeps"
+          ]
+        },
+        {
+          "lift": "gadzoom",
+          "runs": "trees near Gadzoom",
+          "terrain": [
+            "trees",
+            "moguls"
+          ]
+        },
+        {
+          "lift": "littlecloud",
+          "runs": "Great Scott",
+          "terrain": [
+            "steeps",
+            "bowls"
+          ]
+        },
+        {
+          "lift": "littlecloud",
+          "runs": "Regulator Johnson",
+          "terrain": [
+            "steeps",
+            "moguls"
+          ]
+        },
+        {
+          "lift": "gadzoom",
+          "runs": "Peruvian Gulch (upper)",
+          "terrain": [
+            "steeps",
+            "groomers"
+          ]
+        },
+        {
+          "lift": "gadzoom",
+          "runs": "moguls under Gadzoom",
+          "terrain": [
+            "moguls"
+          ]
+        }
+      ],
+      "alternates": [
+        {
+          "lift": "littlecloud",
+          "runs": "bowls under Little Cloud",
+          "terrain": [
+            "bowls",
+            "steeps"
+          ],
+          "note": "explore open terrain"
+        },
+        {
+          "lift": "gadzoom",
+          "runs": "Primrose Path",
+          "terrain": [
+            "groomers",
+            "steeps"
+          ],
+          "note": "high speed"
+        },
+        {
+          "lift": "littlecloud",
+          "runs": "Silver Fox",
+          "terrain": [
+            "steeps",
+            "trees"
+          ],
+          "note": "technical descent"
+        }
+      ],
+      "source": "model"
+    },
+    {
+      "level": "advanced",
+      "window": "midday",
+      "ride": "snowboard",
+      "why": "Ride the softening steeps and moguls under Little Cloud and Gadzoom, focusing on fall-line descents on corn snow.",
+      "laps": [
+        {
+          "lift": "littlecloud",
+          "runs": "Regulator Johnson",
+          "terrain": [
+            "steeps",
+            "moguls"
+          ],
+          "note": "corn snow developing"
+        },
+        {
+          "lift": "littlecloud",
+          "runs": "Silver Fox",
+          "terrain": [
+            "steeps",
+            "moguls"
+          ]
+        },
+        {
+          "lift": "gadzoom",
+          "runs": "Primrose Path",
+          "terrain": [
+            "groomers",
+            "steeps"
+          ]
+        },
+        {
+          "lift": "gadzoom",
+          "runs": "trees near Gadzoom",
+          "terrain": [
+            "trees",
+            "moguls"
+          ]
+        },
+        {
+          "lift": "littlecloud",
+          "runs": "Great Scott",
+          "terrain": [
+            "steeps",
+            "bowls"
+          ]
+        },
+        {
+          "lift": "littlecloud",
+          "runs": "Regulator Johnson",
+          "terrain": [
+            "steeps",
+            "moguls"
+          ]
+        },
+        {
+          "lift": "gadzoom",
+          "runs": "Peruvian Gulch (upper)",
+          "terrain": [
+            "steeps",
+            "groomers"
+          ]
+        },
+        {
+          "lift": "gadzoom",
+          "runs": "moguls under Gadzoom",
+          "terrain": [
+            "moguls"
+          ]
+        }
+      ],
+      "alternates": [
+        {
+          "lift": "littlecloud",
+          "runs": "bowls under Little Cloud",
+          "terrain": [
+            "bowls",
+            "steeps"
+          ],
+          "note": "explore open terrain"
+        },
+        {
+          "lift": "gadzoom",
+          "runs": "Primrose Path",
+          "terrain": [
+            "groomers",
+            "steeps"
+          ],
+          "note": "high speed"
+        },
+        {
+          "lift": "littlecloud",
+          "runs": "Silver Fox",
+          "terrain": [
+            "steeps",
+            "trees"
+          ],
+          "note": "technical descent"
+        }
+      ],
+      "source": "model"
+    },
+    {
+      "level": "advanced",
+      "window": "afternoon",
+      "ride": "ski",
+      "why": "Make the most of the soft, forgiving snow on Gadzoom and Little Cloud's steeps and moguls, ending near the base.",
+      "laps": [
+        {
+          "lift": "littlecloud",
+          "runs": "Regulator Johnson",
+          "terrain": [
+            "steeps",
+            "moguls"
+          ],
+          "note": "slushy late snow"
+        },
+        {
+          "lift": "gadzoom",
+          "runs": "Primrose Path",
+          "terrain": [
+            "groomers",
+            "steeps"
+          ]
+        },
+        {
+          "lift": "littlecloud",
+          "runs": "Silver Fox",
+          "terrain": [
+            "steeps",
+            "moguls"
+          ]
+        },
+        {
+          "lift": "gadzoom",
+          "runs": "trees near Gadzoom",
+          "terrain": [
+            "trees",
+            "moguls"
+          ]
+        },
+        {
+          "lift": "littlecloud",
+          "runs": "Great Scott",
+          "terrain": [
+            "steeps",
+            "bowls"
+          ]
+        },
+        {
+          "lift": "gadzoom",
+          "runs": "Peruvian Gulch (upper)",
+          "terrain": [
+            "steeps",
+            "groomers"
+          ]
+        },
+        {
+          "lift": "littlecloud",
+          "runs": "Regulator Johnson",
+          "terrain": [
+            "steeps",
+            "moguls"
+          ]
+        },
+        {
+          "lift": "gadzoom",
+          "runs": "moguls under Gadzoom",
+          "terrain": [
+            "moguls"
+          ]
+        }
+      ],
+      "alternates": [
+        {
+          "lift": "littlecloud",
+          "runs": "bowls under Little Cloud",
+          "terrain": [
+            "bowls",
+            "steeps"
+          ],
+          "note": "explore open terrain"
+        },
+        {
+          "lift": "gadzoom",
+          "runs": "Primrose Path",
+          "terrain": [
+            "groomers",
+            "steeps"
+          ],
+          "note": "high speed"
+        },
+        {
+          "lift": "littlecloud",
+          "runs": "Silver Fox",
+          "terrain": [
+            "steeps",
+            "trees"
+          ],
+          "note": "technical descent"
+        }
+      ],
+      "source": "model"
+    },
+    {
+      "level": "advanced",
+      "window": "afternoon",
+      "ride": "snowboard",
+      "why": "Enjoy the softest snow of the day on Gadzoom and Little Cloud, prioritizing fall-line descents to the base.",
+      "laps": [
+        {
+          "lift": "littlecloud",
+          "runs": "Regulator Johnson",
+          "terrain": [
+            "steeps",
+            "moguls"
+          ],
+          "note": "slushy late snow"
+        },
+        {
+          "lift": "gadzoom",
+          "runs": "Primrose Path",
+          "terrain": [
+            "groomers",
+            "steeps"
+          ]
+        },
+        {
+          "lift": "littlecloud",
+          "runs": "Silver Fox",
+          "terrain": [
+            "steeps",
+            "moguls"
+          ]
+        },
+        {
+          "lift": "gadzoom",
+          "runs": "trees near Gadzoom",
+          "terrain": [
+            "trees",
+            "moguls"
+          ]
+        },
+        {
+          "lift": "littlecloud",
+          "runs": "Great Scott",
+          "terrain": [
+            "steeps",
+            "bowls"
+          ]
+        },
+        {
+          "lift": "gadzoom",
+          "runs": "Peruvian Gulch (upper)",
+          "terrain": [
+            "steeps",
+            "groomers"
+          ]
+        },
+        {
+          "lift": "littlecloud",
+          "runs": "Regulator Johnson",
+          "terrain": [
+            "steeps",
+            "moguls"
+          ]
+        },
+        {
+          "lift": "gadzoom",
+          "runs": "moguls under Gadzoom",
+          "terrain": [
+            "moguls"
+          ]
+        }
+      ],
+      "alternates": [
+        {
+          "lift": "littlecloud",
+          "runs": "bowls under Little Cloud",
+          "terrain": [
+            "bowls",
+            "steeps"
+          ],
+          "note": "explore open terrain"
+        },
+        {
+          "lift": "gadzoom",
+          "runs": "Primrose Path",
+          "terrain": [
+            "groomers",
+            "steeps"
+          ],
+          "note": "high speed"
+        },
+        {
+          "lift": "littlecloud",
+          "runs": "Silver Fox",
+          "terrain": [
+            "steeps",
+            "trees"
+          ],
+          "note": "technical descent"
+        }
+      ],
+      "source": "model"
+    }
+  ]
+}
