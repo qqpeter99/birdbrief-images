@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>About SkiCall: made by a Cottonwood Canyons local | SkiCall</title>
+  <meta name="description" content="SkiCall is a free, community-driven ski and snowboard game plan made by a local who lives within 30 minutes of Snowbird, Alta, Brighton and Solitude." />
+  <link rel="canonical" href="https://skicall.com/about.html" />
+  <meta name="robots" content="index,follow,max-image-preview:large" />
+  <meta name="theme-color" content="#009bd1" />
+  <link rel="manifest" href="site.webmanifest" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="SkiCall" />
+  <meta property="og:title" content="About SkiCall: made by a Cottonwood Canyons local" />
+  <meta property="og:description" content="A free, community-driven ski and snowboard game plan, built out of love for the Cottonwoods. No ads, no catch." />
+  <meta property="og:url" content="https://skicall.com/about.html" />
+  <meta property="og:image" content="https://skicall.com/images/about/bluebird-ridge.jpg" />
+  <meta property="og:image:width" content="1501" />
+  <meta property="og:image:height" content="1115" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;700;800;900&family=DM+Mono:wght@400;500&family=Fraunces:ital,opsz,wght@0,9..144,500;1,9..144,500&display=swap" rel="stylesheet" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="favicon.ico" sizes="48x48" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+  <link rel="stylesheet" href="styles.css?v=17" />
+  <style>
+    .ab-hero { position: relative; min-height: min(68vh, 600px); display: flex; align-items: flex-end; color: #fff;
+      background: linear-gradient(90deg, rgba(14,24,34,.55) 0%, rgba(14,24,34,.2) 55%, rgba(14,24,34,0) 80%), linear-gradient(180deg, rgba(14,24,34,0) 25%, rgba(14,24,34,.8) 100%), url("images/about/bluebird-ridge.jpg") center 40% / cover no-repeat; }
+    .ab-hero .wrap { width: 100%; padding-bottom: 48px; }
+    .ab-hero .eyebrow { color: #7fd6f5; }
+    .ab-hero h1 { font-weight: 900; text-transform: uppercase; font-size: clamp(36px, 6vw, 72px); line-height: .95; letter-spacing: -.02em; margin: 0 0 14px; text-shadow: 0 2px 18px rgba(0,0,0,.3); }
+    .ab-hero p { font-size: clamp(17px, 2vw, 21px); max-width: 620px; margin: 0; text-shadow: 0 1px 10px rgba(0,0,0,.35); }
+
+    .ab { padding: 64px 0; }
+    .ab + .ab { padding-top: 0; }
+    .ab h2 { font-weight: 900; text-transform: uppercase; font-size: clamp(24px, 3vw, 34px); letter-spacing: -.01em; line-height: 1.05; margin: 0 0 16px; }
+    .ab p { font-size: 18px; line-height: 1.6; margin: 0 0 14px; }
+    .split { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: center; }
+    .split.flip > :first-child { order: 2; }
+    .ab figure { margin: 0; }
+    .ab figure img { display: block; width: 100%; height: 100%; object-fit: cover; border-radius: 4px; }
+    .ab figcaption { font-size: 13px; color: var(--muted); margin-top: 8px; }
+    .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    .ab .pair img { aspect-ratio: 1 / 1; height: auto; }
+    .ab .pair img.right { object-position: 85% 50%; }
+
+    .pull { font-family: var(--serif); font-style: italic; font-size: clamp(24px, 3.2vw, 36px); line-height: 1.3; text-align: center; max-width: 820px; margin: 0 auto; padding: 56px 24px; }
+
+    .mosaic { display: grid; grid-template-columns: 2fr 1fr 1fr; grid-template-rows: 260px 260px; gap: 12px; }
+    .mosaic figure:first-child { grid-row: span 2; }
+    .mosaic figure:nth-child(4) { grid-column: span 2; }
+
+    .beliefs { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin: 28px 0 0; padding: 0; list-style: none; }
+    .beliefs li { border-top: 3px solid var(--accent); padding: 14px 0 0; font-size: 16px; line-height: 1.5; color: var(--ink-2); }
+    .beliefs b { display: block; font-size: 17px; color: var(--ink); margin-bottom: 4px; }
+
+    .promise { background: var(--ink); color: #fff; padding: 48px 0; }
+    .promise .wrap { display: grid; grid-template-columns: 1fr 1.4fr; gap: 40px; align-items: start; }
+    .promise h2 { margin: 0; }
+    .promise p { color: rgba(255,255,255,.85); }
+    .promise .small { font-size: 14px; color: rgba(255,255,255,.6); }
+    .ctas { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
+
+    @media (max-width: 860px) {
+      .split, .promise .wrap { grid-template-columns: 1fr; gap: 24px; }
+      .split.flip > :first-child { order: 0; }
+      .mosaic { grid-template-columns: 1fr 1fr; grid-template-rows: 220px 170px 190px; }
+      .mosaic figure:first-child { grid-row: auto; grid-column: span 2; }
+      .mosaic figure:nth-child(4) { grid-column: span 2; }
+      .beliefs { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 560px) {
+      .ab { padding: 44px 0; }
+      .ab p { font-size: 17px; }
+      .ab-hero { min-height: 440px; }
+      .beliefs { grid-template-columns: 1fr; }
+      .mosaic { grid-template-rows: 200px 150px 170px; }
+    }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "AboutPage",
+  "@id": "https://skicall.com/about.html#page",
+  "url": "https://skicall.com/about.html",
+  "name": "About SkiCall",
+  "description": "SkiCall is a free, community-driven ski and snowboard game plan made by a local who lives within 30 minutes of Snowbird, Alta, Brighton and Solitude.",
+  "inLanguage": "en-US",
+  "isPartOf": { "@id": "https://skicall.com/#website" },
+  "about": { "@id": "https://skicall.com/#org" }
+}
+  </script>
+</head>
+<body>
+  <div class="announce mono">Snowbird is open <b>·</b> <a href="/snowbird/conditions/" style="color:inherit;">Today's Snowbird call</a> <b>·</b> Free all 2026–27 season</div>
+
+  <header class="solid">
+    <div class="wrap">
+      <a class="logo" href="index.html"><img class="logo-mark" src="logo-mark.svg" alt="" width="34" height="34" />Ski<span>Call</span></a>
+      <nav class="mono">
+        <a href="index.html#why">Why</a>
+        <a href="/snowbird/conditions/">Conditions</a>
+        <a href="about.html" aria-current="page">About</a>
+        <a class="nav-btn" href="index.html#daily">Daily brief</a>
+        <a class="nav-btn" href="plan.html">On-demand plan</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="ab-hero" role="img" aria-label="Bluebird day above the Cottonwood Canyons, fresh corduroy and snowy ridges to the horizon">
+    <div class="wrap">
+      <div class="eyebrow mono">About SkiCall</div>
+      <h1>Made in the Cottonwoods</h1>
+      <p>A free, community-driven ski and snowboard game plan from a local who lives within 30 minutes of Snowbird, Alta, Brighton and Solitude.</p>
+    </div>
+  </section>
+
+  <section class="ab">
+    <div class="wrap split">
+      <div>
+        <h2>Why I started SkiCall</h2>
+        <p>I've skied Little and Big Cottonwood Canyons for over five years. Four world-class resorts, 30 minutes from home: I don't know anywhere else like it.</p>
+        <p>But every ski morning meant six tabs: snow, avalanche danger, the canyon road, parking, weather, webcams. SkiCall reads them all and gives one honest call, GO, DECENT or SKIP, with where to park and which lifts to lap.</p>
+      </div>
+      <div class="pair">
+        <figure><img src="images/about/canyon-storm.jpg" alt="Driving up the canyon road in a heavy snowstorm behind a pickup truck" width="1200" height="905" loading="lazy" /><figcaption>Storm morning: worth the drive?</figcaption></figure>
+        <figure><img src="images/about/powder-day-line.jpg" class="right" alt="A long powder-day lift line at Mineral Basin Express in falling snow" width="1200" height="870" loading="lazy" /><figcaption>Powder day at Mineral Basin. Timing is everything.</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <p class="pull">I want everyone who drives up the canyon to have the best day possible on these mountains.</p>
+
+  <section class="ab">
+    <div class="wrap">
+      <div class="mosaic">
+        <figure><img src="images/about/powder-skier.jpg" alt="A skier buried in a cloud of deep powder among snow-loaded trees" width="1589" height="998" loading="lazy" /></figure>
+        <figure><img src="images/about/frosted-trees.jpg" alt="Rime-frosted pines under a deep blue sky" width="918" height="1141" loading="lazy" /></figure>
+        <figure><img src="images/about/snow-depth.jpg" alt="A snowboard standing in front of a utility box buried under a deep pillow of snow" width="677" height="902" loading="lazy" /></figure>
+        <figure><img src="images/about/groomer.jpg" alt="A freshly groomed run in a sunny bowl below rocky peaks" width="1400" height="920" loading="lazy" /></figure>
+      </div>
+
+      <ul class="beliefs">
+        <li><b>An honest call</b>Even when it's SKIP. Not every day is a powder day.</li>
+        <li><b>Numbers over hype</b>What the snow station measured comes first.</li>
+        <li><b>The mountain first</b>Avalanche danger and closures before anything else.</li>
+        <li><b>Share the mountain</b>Ski in control and respect the ropes and each other.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="ab">
+    <div class="wrap split flip">
+      <div>
+        <h2>Built with the local community</h2>
+        <p>I ski with a local crew of skiers and snowboarders. They try every new plan and tell me when it's wrong.</p>
+        <p>SkiCall keeps growing with what we learn on the mountain: local knowledge, ski and snowboard tips, the stashes and the timing. It all goes back to the community, for free. Snowbird is live; Alta, Brighton and Solitude are next.</p>
+      </div>
+      <div class="pair">
+        <figure><img src="images/about/chairlift.jpg" alt="Riding a chairlift up through snow-covered pines" width="1200" height="837" loading="lazy" /></figure>
+        <figure><img src="images/about/trail-signs.jpg" alt="Trail signs half buried in snow at a junction in the trees" width="1200" height="798" loading="lazy" /></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="promise">
+    <div class="wrap">
+      <h2>Free, and no catch</h2>
+      <div>
+        <p>No ads. We don't sell or share your email. Every email has a one-click unsubscribe. Got an idea or a fix? Reply to any SkiCall email.</p>
+        <p class="small">SkiCall turns public data from Snowbird, NRCS SNOTEL, the National Weather Service, Open-Meteo, the Utah Avalanche Center and UDOT into a plan, using our own map of the mountain. It can't see live lift lines, so check the lift report at the base. Independent, and not affiliated with any resort.</p>
+        <div class="ctas">
+          <a class="btn" href="index.html#subscribe">Get the daily brief</a>
+          <a class="btn ghost" href="plan.html">Build my plan</a>
+          <a class="btn ghost" href="mailto:?subject=Free%20ski%20and%20snowboard%20plans%20for%20the%20Cottonwoods&amp;body=Found%20this%20for%20our%20ski%20days%3A%20SkiCall%20sends%20a%20free%207am%20GO%2C%20DECENT%20or%20SKIP%20call%20for%20Snowbird%2C%20with%20where%20to%20park%20and%20which%20lifts%20to%20lap.%20You%20can%20also%20get%20a%20plan%20for%20your%20own%20day.%0A%0Ahttps%3A%2F%2Fskicall.com%2F%0A%0AToday's%20call%3A%20https%3A%2F%2Fskicall.com%2Fsnowbird%2Fconditions%2F">Tell a ski buddy</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      <span><a href="index.html#daily">Daily ski brief</a> · <a href="plan.html">On-demand ski and snowboard plan</a> · <a href="/snowbird/conditions/">Snowbird conditions today</a> · <a href="about.html">About</a></span>
+      <span>SkiCall is independent and not affiliated with Snowbird. Photos: SkiCall.</span>
+    </div>
+  </footer>
+</body>
+</html>

@@ -222,6 +222,7 @@ nav .nav-btn.ghost:hover { background: rgba(255,255,255,.12); }
 @media (max-width: 560px) {
   /* Both menu buttons stay visible on phones, so they just get smaller. */
   nav .nav-btn { margin-left: 4px; padding: 8px 7px; font-size: 9.5px; letter-spacing: .02em; white-space: nowrap; }
+  nav a:not(.nav-btn) { margin-left: 10px; font-size: 10.5px; letter-spacing: .02em; }
   .logo { font-size: 17px; }
   .logo-mark { width: 26px; height: 26px; margin-right: 6px; }
   header .wrap { gap: 8px; padding: 0 16px; }
