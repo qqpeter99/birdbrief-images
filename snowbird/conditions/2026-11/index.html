@@ -53,6 +53,13 @@
 .cond ul.days .tag { display: inline-block; min-width: 64px; font: 700 12px var(--mono); letter-spacing: .08em; }
 .cond .crumbs { font-size: 13px; color: var(--muted); }
 .cond .plans > * { min-width: 0; }
+.cond .charts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+.cond .charts figure { margin: 0; border: 1px solid var(--line); padding: 6px 4px 0; min-width: 0; }
+.cond .charts svg { display: block; width: 100%; height: auto; }
+.cond details { margin: 10px 0 0; font-size: 14px; }
+.cond details summary { cursor: pointer; color: var(--muted); }
+.cond details table { margin-top: 8px; }
+@media (max-width: 980px) { .cond .charts { grid-template-columns: 1fr; max-width: 520px; } }
 @media (max-width: 680px) {
   .cond { padding: 24px 16px 48px; }
   .cond .plans { grid-template-columns: 1fr; }
