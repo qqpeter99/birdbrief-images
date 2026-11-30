@@ -311,3 +311,22 @@ button:disabled { opacity: .6; cursor: progress; }
   #ondemand { padding: 72px 0; }
   #ondemand .steps-list { grid-template-columns: 1fr; }
 }
+
+/* ---- Why SkiCall: a local's honest call (photo + plain promises) ---- */
+.local { display: grid; grid-template-columns: 1.05fr 1fr; gap: 48px; align-items: center; }
+.local-photo { margin: 0; }
+.local-photo img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; object-position: 30% 50%; border-radius: 4px; }
+.local-photo figcaption { font-size: 13px; color: var(--muted); margin-top: 8px; }
+.local-copy h2 { margin-top: 0; }
+.local-lede { font-size: 19px; line-height: 1.55; color: var(--ink-2); margin: 0 0 20px; }
+.local-points { list-style: none; padding: 0; margin: 0 0 18px; }
+.local-points li { font-size: 16px; line-height: 1.5; color: var(--muted); padding: 12px 0; border-top: 1px solid var(--line); }
+.local-points li:last-child { border-bottom: 1px solid var(--line); }
+.local-points b { color: var(--ink); }
+.local-limit { font-size: 14px; color: var(--muted); font-style: italic; margin: 0 0 16px; }
+.local-more { font-weight: 700; color: var(--accent-ink); text-decoration: none; }
+.local-more:hover { text-decoration: underline; }
+@media (max-width: 860px) {
+  .local { grid-template-columns: 1fr; gap: 24px; }
+  .local-lede { font-size: 18px; }
+}
