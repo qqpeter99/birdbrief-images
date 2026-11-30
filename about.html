@@ -183,8 +183,19 @@
   <footer>
     <div class="wrap">
       <span><a href="index.html#daily">Daily ski brief</a> · <a href="plan.html">On-demand ski and snowboard plan</a> · <a href="/snowbird/conditions/">Today's call</a> · <a href="about.html">About</a></span>
+      <span>Feedback or ideas: <a id="contact" href="#">support [at] skicall [dot] com</a></span>
       <span>SkiCall is independent and not affiliated with Snowbird. Photos: SkiCall.</span>
     </div>
   </footer>
+  <script>
+    // The address is put together here rather than written in the page, so
+    // most spam bots that scrape pages for email addresses never see it.
+    (function () {
+      var a = document.getElementById('contact');
+      var addr = ['support', 'skicall.com'].join('@');
+      a.textContent = addr;
+      a.href = 'mailto:' + addr + '?subject=' + encodeURIComponent('SkiCall feedback');
+    })();
+  </script>
 </body>
 </html>
