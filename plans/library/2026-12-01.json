@@ -1,15 +1,16 @@
 {
   "version": 1,
   "date": "2026-12-01",
-  "dayKey": "tomorrow",
-  "slot": "evening",
+  "dayKey": "today",
+  "slot": "manual",
   "slots": [
-    "evening"
+    "evening",
+    "manual"
   ],
-  "generatedAt": "2026-12-01T00:31:07.590Z",
+  "generatedAt": "2026-12-01T15:31:10.146Z",
   "model": "gemini-2.5-flash",
-  "conditions": "Light snow is expected throughout the day with temperatures hovering around freezing, offering soft conditions. Sheltered slopes will likely hold the best snow, and groomers are reported to be excellent for carving.",
-  "watchOut": "Early season conditions mean hidden obstacles may exist at or below the snow surface, so exercise caution.",
+  "conditions": "Today brings an inch of new snow on a 23-inch base, with mostly cloudy skies and intermittent light flurries. Early season conditions mean groomers will be the most consistent, with south-facing slopes softening to corn by midday. Only select lifts are scheduled to spin today.",
+  "watchOut": "Be aware of early season conditions with potential objects below the snow surface and moderate avalanche danger in uncontrolled terrain; check for any changes to scheduled lift operations.",
   "sources": {
     "snowbird": "ok",
     "snotel": "ok",
@@ -24,27 +25,47 @@
     "parkingMap": "ok",
     "trailMap": "ok"
   },
-  "problems": [
-    "cruiser|midday|ski: expert run \"Regulator Traverse to blue groomers\" replaced in a cruiser plan",
-    "cruiser|midday|snowboard: expert run \"Regulator Traverse to blue groomers\" replaced in a cruiser plan"
-  ],
+  "problems": [],
   "variants": [
     {
       "level": "learning",
       "window": "morning",
       "ride": "ski",
-      "why": "Focus on gentle, sheltered groomers in Gad Valley to build confidence on early season snow with light snowfall.",
+      "why": "Focus on gentle, consistent groomers in Gad Valley to build confidence on the fresh, firm morning snow.",
       "laps": [
         {
           "lift": "babythunder",
-          "runs": "gentle groomers under Baby Thunder",
+          "runs": "Baby Thunder",
+          "terrain": [
+            "groomers"
+          ],
+          "note": "Warm up on the gentle slope."
+        },
+        {
+          "lift": "babythunder",
+          "runs": "Baby Thunder",
+          "terrain": [
+            "groomers"
+          ]
+        },
+        {
+          "lift": "midgad",
+          "runs": "Big Emma",
+          "terrain": [
+            "groomers"
+          ],
+          "note": "Progress to a longer, easy blue."
+        },
+        {
+          "lift": "midgad",
+          "runs": "Big Emma",
           "terrain": [
             "groomers"
           ]
         },
         {
           "lift": "babythunder",
-          "runs": "gentle groomers under Baby Thunder",
+          "runs": "Baby Thunder",
           "terrain": [
             "groomers"
           ]
@@ -57,36 +78,15 @@
           ]
         },
         {
+          "lift": "babythunder",
+          "runs": "Baby Thunder",
+          "terrain": [
+            "groomers"
+          ]
+        },
+        {
           "lift": "midgad",
           "runs": "Big Emma",
-          "terrain": [
-            "groomers"
-          ]
-        },
-        {
-          "lift": "babythunder",
-          "runs": "gentle groomers under Baby Thunder",
-          "terrain": [
-            "groomers"
-          ]
-        },
-        {
-          "lift": "wilbere",
-          "runs": "Wilbere Ridge",
-          "terrain": [
-            "groomers"
-          ]
-        },
-        {
-          "lift": "wilbere",
-          "runs": "Wilbere Ridge",
-          "terrain": [
-            "groomers"
-          ]
-        },
-        {
-          "lift": "babythunder",
-          "runs": "gentle groomers under Baby Thunder",
           "terrain": [
             "groomers"
           ]
@@ -95,7 +95,7 @@
       "alternates": [
         {
           "lift": "babythunder",
-          "runs": "gentle groomers under Baby Thunder",
+          "runs": "Baby Thunder",
           "terrain": [
             "groomers"
           ]
@@ -108,8 +108,8 @@
           ]
         },
         {
-          "lift": "wilbere",
-          "runs": "Wilbere Ridge",
+          "lift": "babythunder",
+          "runs": "Baby Thunder",
           "terrain": [
             "groomers"
           ]
@@ -121,18 +121,41 @@
       "level": "learning",
       "window": "morning",
       "ride": "snowboard",
-      "why": "Focus on gentle, sheltered groomers in Gad Valley to build confidence on early season snow with light snowfall.",
+      "why": "Gentle groomers in Gad Valley provide a smooth learning environment on the fresh morning snow, avoiding flats.",
       "laps": [
         {
           "lift": "babythunder",
-          "runs": "gentle groomers under Baby Thunder",
+          "runs": "Baby Thunder",
+          "terrain": [
+            "groomers"
+          ],
+          "note": "Warm up on the gentle slope."
+        },
+        {
+          "lift": "babythunder",
+          "runs": "Baby Thunder",
+          "terrain": [
+            "groomers"
+          ]
+        },
+        {
+          "lift": "midgad",
+          "runs": "Big Emma",
+          "terrain": [
+            "groomers"
+          ],
+          "note": "Progress to a longer, easy blue."
+        },
+        {
+          "lift": "midgad",
+          "runs": "Big Emma",
           "terrain": [
             "groomers"
           ]
         },
         {
           "lift": "babythunder",
-          "runs": "gentle groomers under Baby Thunder",
+          "runs": "Baby Thunder",
           "terrain": [
             "groomers"
           ]
@@ -145,36 +168,15 @@
           ]
         },
         {
+          "lift": "babythunder",
+          "runs": "Baby Thunder",
+          "terrain": [
+            "groomers"
+          ]
+        },
+        {
           "lift": "midgad",
           "runs": "Big Emma",
-          "terrain": [
-            "groomers"
-          ]
-        },
-        {
-          "lift": "babythunder",
-          "runs": "gentle groomers under Baby Thunder",
-          "terrain": [
-            "groomers"
-          ]
-        },
-        {
-          "lift": "wilbere",
-          "runs": "Wilbere Ridge",
-          "terrain": [
-            "groomers"
-          ]
-        },
-        {
-          "lift": "wilbere",
-          "runs": "Wilbere Ridge",
-          "terrain": [
-            "groomers"
-          ]
-        },
-        {
-          "lift": "babythunder",
-          "runs": "gentle groomers under Baby Thunder",
           "terrain": [
             "groomers"
           ]
@@ -183,7 +185,7 @@
       "alternates": [
         {
           "lift": "babythunder",
-          "runs": "gentle groomers under Baby Thunder",
+          "runs": "Baby Thunder",
           "terrain": [
             "groomers"
           ]
@@ -196,8 +198,8 @@
           ]
         },
         {
-          "lift": "wilbere",
-          "runs": "Wilbere Ridge",
+          "lift": "babythunder",
+          "runs": "Baby Thunder",
           "terrain": [
             "groomers"
           ]
@@ -209,11 +211,41 @@
       "level": "learning",
       "window": "midday",
       "ride": "ski",
-      "why": "Continue practicing on accessible, well-maintained slopes in Gad Valley as the snow softens and light snow continues.",
+      "why": "Enjoy the softening snow on Gad Valley's gentle groomers, keeping laps consistent for continued learning.",
       "laps": [
         {
           "lift": "babythunder",
-          "runs": "gentle groomers under Baby Thunder",
+          "runs": "Baby Thunder",
+          "terrain": [
+            "groomers"
+          ],
+          "note": "Start on soft, easy terrain."
+        },
+        {
+          "lift": "babythunder",
+          "runs": "Baby Thunder",
+          "terrain": [
+            "groomers"
+          ]
+        },
+        {
+          "lift": "midgad",
+          "runs": "Big Emma",
+          "terrain": [
+            "groomers"
+          ],
+          "note": "Practice turns on the longer blue."
+        },
+        {
+          "lift": "midgad",
+          "runs": "Big Emma",
+          "terrain": [
+            "groomers"
+          ]
+        },
+        {
+          "lift": "babythunder",
+          "runs": "Baby Thunder",
           "terrain": [
             "groomers"
           ]
@@ -227,7 +259,7 @@
         },
         {
           "lift": "babythunder",
-          "runs": "gentle groomers under Baby Thunder",
+          "runs": "Baby Thunder",
           "terrain": [
             "groomers"
           ]
@@ -235,34 +267,6 @@
         {
           "lift": "midgad",
           "runs": "Big Emma",
-          "terrain": [
-            "groomers"
-          ]
-        },
-        {
-          "lift": "wilbere",
-          "runs": "Wilbere Ridge",
-          "terrain": [
-            "groomers"
-          ]
-        },
-        {
-          "lift": "babythunder",
-          "runs": "gentle groomers under Baby Thunder",
-          "terrain": [
-            "groomers"
-          ]
-        },
-        {
-          "lift": "wilbere",
-          "runs": "Wilbere Ridge",
-          "terrain": [
-            "groomers"
-          ]
-        },
-        {
-          "lift": "babythunder",
-          "runs": "gentle groomers under Baby Thunder",
           "terrain": [
             "groomers"
           ]
@@ -271,7 +275,7 @@
       "alternates": [
         {
           "lift": "babythunder",
-          "runs": "gentle groomers under Baby Thunder",
+          "runs": "Baby Thunder",
           "terrain": [
             "groomers"
           ]
@@ -284,8 +288,8 @@
           ]
         },
         {
-          "lift": "wilbere",
-          "runs": "Wilbere Ridge",
+          "lift": "babythunder",
+          "runs": "Baby Thunder",
           "terrain": [
             "groomers"
           ]
@@ -297,11 +301,41 @@
       "level": "learning",
       "window": "midday",
       "ride": "snowboard",
-      "why": "Continue practicing on accessible, well-maintained slopes in Gad Valley as the snow softens and light snow continues.",
+      "why": "Midday offers softer snow on Gad Valley's gentle groomers, ideal for progression without encountering icy spots or flats.",
       "laps": [
         {
           "lift": "babythunder",
-          "runs": "gentle groomers under Baby Thunder",
+          "runs": "Baby Thunder",
+          "terrain": [
+            "groomers"
+          ],
+          "note": "Start on soft, easy terrain."
+        },
+        {
+          "lift": "babythunder",
+          "runs": "Baby Thunder",
+          "terrain": [
+            "groomers"
+          ]
+        },
+        {
+          "lift": "midgad",
+          "runs": "Big Emma",
+          "terrain": [
+            "groomers"
+          ],
+          "note": "Practice turns on the longer blue."
+        },
+        {
+          "lift": "midgad",
+          "runs": "Big Emma",
+          "terrain": [
+            "groomers"
+          ]
+        },
+        {
+          "lift": "babythunder",
+          "runs": "Baby Thunder",
           "terrain": [
             "groomers"
           ]
@@ -315,7 +349,7 @@
         },
         {
           "lift": "babythunder",
-          "runs": "gentle groomers under Baby Thunder",
+          "runs": "Baby Thunder",
           "terrain": [
             "groomers"
           ]
@@ -323,34 +357,6 @@
         {
           "lift": "midgad",
           "runs": "Big Emma",
-          "terrain": [
-            "groomers"
-          ]
-        },
-        {
-          "lift": "wilbere",
-          "runs": "Wilbere Ridge",
-          "terrain": [
-            "groomers"
-          ]
-        },
-        {
-          "lift": "babythunder",
-          "runs": "gentle groomers under Baby Thunder",
-          "terrain": [
-            "groomers"
-          ]
-        },
-        {
-          "lift": "wilbere",
-          "runs": "Wilbere Ridge",
-          "terrain": [
-            "groomers"
-          ]
-        },
-        {
-          "lift": "babythunder",
-          "runs": "gentle groomers under Baby Thunder",
           "terrain": [
             "groomers"
           ]
@@ -359,7 +365,7 @@
       "alternates": [
         {
           "lift": "babythunder",
-          "runs": "gentle groomers under Baby Thunder",
+          "runs": "Baby Thunder",
           "terrain": [
             "groomers"
           ]
@@ -372,8 +378,8 @@
           ]
         },
         {
-          "lift": "wilbere",
-          "runs": "Wilbere Ridge",
+          "lift": "babythunder",
+          "runs": "Baby Thunder",
           "terrain": [
             "groomers"
           ]
@@ -385,32 +391,41 @@
       "level": "learning",
       "window": "afternoon",
       "ride": "ski",
-      "why": "Enjoy the softer snow on lower mountain groomers in Gad Valley as the day progresses and light snow continues.",
+      "why": "Focus on easily accessible, sun-softened groomers in Gad Valley, ensuring a comfortable end to the day.",
       "laps": [
         {
-          "lift": "wilbere",
-          "runs": "Wilbere Ridge",
+          "lift": "babythunder",
+          "runs": "Baby Thunder",
+          "terrain": [
+            "groomers"
+          ],
+          "note": "Enjoy the soft afternoon snow."
+        },
+        {
+          "lift": "babythunder",
+          "runs": "Baby Thunder",
+          "terrain": [
+            "groomers"
+          ]
+        },
+        {
+          "lift": "midgad",
+          "runs": "Big Emma",
+          "terrain": [
+            "groomers"
+          ],
+          "note": "Take advantage of the longer run."
+        },
+        {
+          "lift": "midgad",
+          "runs": "Big Emma",
           "terrain": [
             "groomers"
           ]
         },
         {
           "lift": "babythunder",
-          "runs": "gentle groomers under Baby Thunder",
-          "terrain": [
-            "groomers"
-          ]
-        },
-        {
-          "lift": "wilbere",
-          "runs": "Wilbere Ridge",
-          "terrain": [
-            "groomers"
-          ]
-        },
-        {
-          "lift": "babythunder",
-          "runs": "gentle groomers under Baby Thunder",
+          "runs": "Baby Thunder",
           "terrain": [
             "groomers"
           ]
@@ -424,7 +439,7 @@
         },
         {
           "lift": "babythunder",
-          "runs": "gentle groomers under Baby Thunder",
+          "runs": "Baby Thunder",
           "terrain": [
             "groomers"
           ]
@@ -432,13 +447,6 @@
         {
           "lift": "midgad",
           "runs": "Big Emma",
-          "terrain": [
-            "groomers"
-          ]
-        },
-        {
-          "lift": "wilbere",
-          "runs": "Wilbere Ridge",
           "terrain": [
             "groomers"
           ]
@@ -447,7 +455,7 @@
       "alternates": [
         {
           "lift": "babythunder",
-          "runs": "gentle groomers under Baby Thunder",
+          "runs": "Baby Thunder",
           "terrain": [
             "groomers"
           ]
@@ -460,8 +468,8 @@
           ]
         },
         {
-          "lift": "wilbere",
-          "runs": "Wilbere Ridge",
+          "lift": "babythunder",
+          "runs": "Baby Thunder",
           "terrain": [
             "groomers"
           ]
@@ -473,32 +481,41 @@
       "level": "learning",
       "window": "afternoon",
       "ride": "snowboard",
-      "why": "Enjoy the softer snow on lower mountain groomers in Gad Valley as the day progresses and light snow continues.",
+      "why": "Afternoon plans prioritize sun-softened groomers in Gad Valley, providing a forgiving surface for learning without flats.",
       "laps": [
         {
-          "lift": "wilbere",
-          "runs": "Wilbere Ridge",
+          "lift": "babythunder",
+          "runs": "Baby Thunder",
+          "terrain": [
+            "groomers"
+          ],
+          "note": "Enjoy the soft afternoon snow."
+        },
+        {
+          "lift": "babythunder",
+          "runs": "Baby Thunder",
+          "terrain": [
+            "groomers"
+          ]
+        },
+        {
+          "lift": "midgad",
+          "runs": "Big Emma",
+          "terrain": [
+            "groomers"
+          ],
+          "note": "Take advantage of the longer run."
+        },
+        {
+          "lift": "midgad",
+          "runs": "Big Emma",
           "terrain": [
             "groomers"
           ]
         },
         {
           "lift": "babythunder",
-          "runs": "gentle groomers under Baby Thunder",
-          "terrain": [
-            "groomers"
-          ]
-        },
-        {
-          "lift": "wilbere",
-          "runs": "Wilbere Ridge",
-          "terrain": [
-            "groomers"
-          ]
-        },
-        {
-          "lift": "babythunder",
-          "runs": "gentle groomers under Baby Thunder",
+          "runs": "Baby Thunder",
           "terrain": [
             "groomers"
           ]
@@ -512,7 +529,7 @@
         },
         {
           "lift": "babythunder",
-          "runs": "gentle groomers under Baby Thunder",
+          "runs": "Baby Thunder",
           "terrain": [
             "groomers"
           ]
@@ -520,13 +537,6 @@
         {
           "lift": "midgad",
           "runs": "Big Emma",
-          "terrain": [
-            "groomers"
-          ]
-        },
-        {
-          "lift": "wilbere",
-          "runs": "Wilbere Ridge",
           "terrain": [
             "groomers"
           ]
@@ -535,7 +545,7 @@
       "alternates": [
         {
           "lift": "babythunder",
-          "runs": "gentle groomers under Baby Thunder",
+          "runs": "Baby Thunder",
           "terrain": [
             "groomers"
           ]
@@ -548,8 +558,8 @@
           ]
         },
         {
-          "lift": "wilbere",
-          "runs": "Wilbere Ridge",
+          "lift": "babythunder",
+          "runs": "Baby Thunder",
           "terrain": [
             "groomers"
           ]
@@ -561,32 +571,19 @@
       "level": "cruiser",
       "window": "morning",
       "ride": "ski",
-      "why": "Start on well-groomed blue runs in Gad Valley, progressing to slightly steeper terrain as confidence builds on early season snow.",
+      "why": "Start on fresh groomers in Gad Valley, then explore varied blue terrain as the snow softens.",
       "laps": [
         {
-          "lift": "midgad",
-          "runs": "Big Emma",
+          "lift": "gadzoom",
+          "runs": "Chip's Run (upper section) to blue groomers under Gadzoom",
           "terrain": [
             "groomers"
-          ]
+          ],
+          "note": "Warm up on wide, fresh groomers."
         },
         {
           "lift": "gadzoom",
-          "runs": "blue groomers under Gadzoom",
-          "terrain": [
-            "groomers"
-          ]
-        },
-        {
-          "lift": "midgad",
-          "runs": "Lunch Run",
-          "terrain": [
-            "groomers"
-          ]
-        },
-        {
-          "lift": "gadzoom",
-          "runs": "blue groomers under Gadzoom",
+          "runs": "Gadzoom groomers",
           "terrain": [
             "groomers"
           ]
@@ -599,22 +596,38 @@
           ]
         },
         {
+          "lift": "midgad",
+          "runs": "Lunch Run",
+          "terrain": [
+            "groomers",
+            "trees"
+          ]
+        },
+        {
           "lift": "gadzoom",
-          "runs": "blue groomers under Gadzoom",
+          "runs": "Bananas",
+          "terrain": [
+            "groomers",
+            "moguls"
+          ]
+        },
+        {
+          "lift": "midgad",
+          "runs": "Mid-Gad groomers",
+          "terrain": [
+            "groomers"
+          ]
+        },
+        {
+          "lift": "gadzoom",
+          "runs": "Gadzoom groomers",
           "terrain": [
             "groomers"
           ]
         },
         {
           "lift": "midgad",
-          "runs": "Lunch Run",
-          "terrain": [
-            "groomers"
-          ]
-        },
-        {
-          "lift": "gadzoom",
-          "runs": "blue groomers under Gadzoom",
+          "runs": "Big Emma",
           "terrain": [
             "groomers"
           ]
@@ -624,145 +637,6 @@
         {
           "lift": "wilbere",
           "runs": "Wilbere Ridge",
-          "terrain": [
-            "groomers"
-          ]
-        },
-        {
-          "lift": "midgad",
-          "runs": "Lunch Run",
-          "terrain": [
-            "groomers"
-          ]
-        },
-        {
-          "lift": "gadzoom",
-          "runs": "blue groomers under Gadzoom",
-          "terrain": [
-            "groomers"
-          ]
-        }
-      ],
-      "source": "model"
-    },
-    {
-      "level": "cruiser",
-      "window": "morning",
-      "ride": "snowboard",
-      "why": "Start on well-groomed blue runs in Gad Valley, progressing to slightly steeper terrain as confidence builds on early season snow.",
-      "laps": [
-        {
-          "lift": "midgad",
-          "runs": "Big Emma",
-          "terrain": [
-            "groomers"
-          ]
-        },
-        {
-          "lift": "gadzoom",
-          "runs": "blue groomers under Gadzoom",
-          "terrain": [
-            "groomers"
-          ]
-        },
-        {
-          "lift": "midgad",
-          "runs": "Lunch Run",
-          "terrain": [
-            "groomers"
-          ]
-        },
-        {
-          "lift": "gadzoom",
-          "runs": "blue groomers under Gadzoom",
-          "terrain": [
-            "groomers"
-          ]
-        },
-        {
-          "lift": "midgad",
-          "runs": "Big Emma",
-          "terrain": [
-            "groomers"
-          ]
-        },
-        {
-          "lift": "gadzoom",
-          "runs": "blue groomers under Gadzoom",
-          "terrain": [
-            "groomers"
-          ]
-        },
-        {
-          "lift": "midgad",
-          "runs": "Lunch Run",
-          "terrain": [
-            "groomers"
-          ]
-        },
-        {
-          "lift": "gadzoom",
-          "runs": "blue groomers under Gadzoom",
-          "terrain": [
-            "groomers"
-          ]
-        }
-      ],
-      "alternates": [
-        {
-          "lift": "wilbere",
-          "runs": "Wilbere Ridge",
-          "terrain": [
-            "groomers"
-          ]
-        },
-        {
-          "lift": "midgad",
-          "runs": "Lunch Run",
-          "terrain": [
-            "groomers"
-          ]
-        },
-        {
-          "lift": "gadzoom",
-          "runs": "blue groomers under Gadzoom",
-          "terrain": [
-            "groomers"
-          ]
-        }
-      ],
-      "source": "model"
-    },
-    {
-      "level": "cruiser",
-      "window": "midday",
-      "ride": "ski",
-      "why": "Explore a variety of blue groomers in Gad Valley, taking advantage of softening snow and good visibility as light snow continues.",
-      "laps": [
-        {
-          "lift": "gadzoom",
-          "runs": "blue groomers under Gadzoom",
-          "terrain": [
-            "groomers"
-          ]
-        },
-        {
-          "lift": "midgad",
-          "runs": "Lunch Run",
-          "terrain": [
-            "groomers"
-          ]
-        },
-        {
-          "lift": "gadzoom",
-          "runs": "blue groomers under Gadzoom",
-          "terrain": [
-            "groomers"
-          ]
-        },
-        {
-          "lift": "midgad",
-          "runs": "Lunch Run",
           "terrain": [
             "groomers"
           ]
@@ -776,14 +650,38 @@
         },
         {
           "lift": "midgad",
-          "runs": "Lunch Run",
+          "runs": "Mid-Gad trees (easy side)",
+          "terrain": [
+            "trees"
+          ]
+        }
+      ],
+      "source": "model"
+    },
+    {
+      "level": "cruiser",
+      "window": "morning",
+      "ride": "snowboard",
+      "why": "Enjoy the morning's fresh groomers in Gad Valley, focusing on wide-open blues with minimal flats.",
+      "laps": [
+        {
+          "lift": "gadzoom",
+          "runs": "Chip's Run (upper section) to blue groomers under Gadzoom",
+          "terrain": [
+            "groomers"
+          ],
+          "note": "Warm up on wide, fresh groomers."
+        },
+        {
+          "lift": "gadzoom",
+          "runs": "Gadzoom groomers",
           "terrain": [
             "groomers"
           ]
         },
         {
-          "lift": "gadzoom",
-          "runs": "blue groomers under Gadzoom",
+          "lift": "midgad",
+          "runs": "Big Emma",
           "terrain": [
             "groomers"
           ]
@@ -791,6 +689,36 @@
         {
           "lift": "midgad",
           "runs": "Lunch Run",
+          "terrain": [
+            "groomers",
+            "trees"
+          ]
+        },
+        {
+          "lift": "gadzoom",
+          "runs": "Bananas",
+          "terrain": [
+            "groomers",
+            "moguls"
+          ]
+        },
+        {
+          "lift": "midgad",
+          "runs": "Mid-Gad groomers",
+          "terrain": [
+            "groomers"
+          ]
+        },
+        {
+          "lift": "gadzoom",
+          "runs": "Gadzoom groomers",
+          "terrain": [
+            "groomers"
+          ]
+        },
+        {
+          "lift": "midgad",
+          "runs": "Big Emma",
           "terrain": [
             "groomers"
           ]
@@ -800,57 +728,6 @@
         {
           "lift": "wilbere",
           "runs": "Wilbere Ridge",
-          "terrain": [
-            "groomers"
-          ]
-        },
-        {
-          "lift": "midgad",
-          "runs": "Lunch Run",
-          "terrain": [
-            "groomers"
-          ]
-        },
-        {
-          "lift": "gadzoom",
-          "runs": "blue groomers under Gadzoom",
-          "terrain": [
-            "groomers"
-          ]
-        }
-      ],
-      "source": "model"
-    },
-    {
-      "level": "cruiser",
-      "window": "midday",
-      "ride": "snowboard",
-      "why": "Explore a variety of blue groomers in Gad Valley, taking advantage of softening snow and good visibility as light snow continues.",
-      "laps": [
-        {
-          "lift": "gadzoom",
-          "runs": "blue groomers under Gadzoom",
-          "terrain": [
-            "groomers"
-          ]
-        },
-        {
-          "lift": "midgad",
-          "runs": "Lunch Run",
-          "terrain": [
-            "groomers"
-          ]
-        },
-        {
-          "lift": "gadzoom",
-          "runs": "blue groomers under Gadzoom",
-          "terrain": [
-            "groomers"
-          ]
-        },
-        {
-          "lift": "midgad",
-          "runs": "Lunch Run",
           "terrain": [
             "groomers"
           ]
@@ -864,21 +741,77 @@
         },
         {
           "lift": "midgad",
-          "runs": "Lunch Run",
+          "runs": "Mid-Gad trees (easy side)",
+          "terrain": [
+            "trees"
+          ]
+        }
+      ],
+      "source": "model"
+    },
+    {
+      "level": "cruiser",
+      "window": "midday",
+      "ride": "ski",
+      "why": "Head to Mineral Basin midday for sun-softened snow and wide-open bowls, then return to frontside groomers.",
+      "laps": [
+        {
+          "lift": "peruvian",
+          "runs": "Chip's Run (upper section)",
+          "terrain": [
+            "groomers"
+          ],
+          "note": "Warm up on a long, consistent blue."
+        },
+        {
+          "lift": "peruvian",
+          "runs": "Peruvian Gulch groomers",
           "terrain": [
             "groomers"
           ]
         },
         {
-          "lift": "gadzoom",
-          "runs": "blue groomers under Gadzoom",
+          "lift": "mineral",
+          "runs": "Mineral Basin groomers",
+          "terrain": [
+            "bowls",
+            "groomers"
+          ],
+          "note": "Enjoy the softening snow in the basin."
+        },
+        {
+          "lift": "baldy",
+          "runs": "Baldy Express groomers",
+          "terrain": [
+            "bowls",
+            "groomers"
+          ]
+        },
+        {
+          "lift": "mineral",
+          "runs": "Mineral Basin bowls",
+          "terrain": [
+            "bowls"
+          ]
+        },
+        {
+          "lift": "peruvian",
+          "runs": "Peruvian Gulch groomers",
           "terrain": [
             "groomers"
           ]
         },
         {
-          "lift": "midgad",
-          "runs": "Lunch Run",
+          "lift": "mineral",
+          "runs": "Mineral Basin groomers",
+          "terrain": [
+            "bowls",
+            "groomers"
+          ]
+        },
+        {
+          "lift": "peruvian",
+          "runs": "Chip's Run (upper section)",
           "terrain": [
             "groomers"
           ]
@@ -886,22 +819,115 @@
       ],
       "alternates": [
         {
-          "lift": "wilbere",
-          "runs": "Wilbere Ridge",
+          "lift": "tram",
+          "runs": "Chip's Run (upper section)",
           "terrain": [
             "groomers"
           ]
         },
         {
-          "lift": "midgad",
-          "runs": "Lunch Run",
+          "lift": "baldy",
+          "runs": "Baldy Express bowls",
+          "terrain": [
+            "bowls"
+          ]
+        },
+        {
+          "lift": "peruvian",
+          "runs": "Peruvian Gulch groomers",
+          "terrain": [
+            "groomers"
+          ]
+        }
+      ],
+      "source": "model"
+    },
+    {
+      "level": "cruiser",
+      "window": "midday",
+      "ride": "snowboard",
+      "why": "Explore Mineral Basin midday for sun-softened bowls and groomers, returning to the frontside with minimal flats.",
+      "laps": [
+        {
+          "lift": "peruvian",
+          "runs": "Chip's Run (upper section)",
+          "terrain": [
+            "groomers"
+          ],
+          "note": "Warm up on a long, consistent blue."
+        },
+        {
+          "lift": "peruvian",
+          "runs": "Peruvian Gulch groomers",
           "terrain": [
             "groomers"
           ]
         },
         {
-          "lift": "gadzoom",
-          "runs": "blue groomers under Gadzoom",
+          "lift": "mineral",
+          "runs": "Mineral Basin groomers",
+          "terrain": [
+            "bowls",
+            "groomers"
+          ],
+          "note": "Enjoy the softening snow in the basin."
+        },
+        {
+          "lift": "baldy",
+          "runs": "Baldy Express groomers",
+          "terrain": [
+            "bowls",
+            "groomers"
+          ]
+        },
+        {
+          "lift": "mineral",
+          "runs": "Mineral Basin bowls",
+          "terrain": [
+            "bowls"
+          ]
+        },
+        {
+          "lift": "peruvian",
+          "runs": "Peruvian Gulch groomers",
+          "terrain": [
+            "groomers"
+          ]
+        },
+        {
+          "lift": "mineral",
+          "runs": "Mineral Basin groomers",
+          "terrain": [
+            "bowls",
+            "groomers"
+          ]
+        },
+        {
+          "lift": "peruvian",
+          "runs": "Chip's Run (upper section)",
+          "terrain": [
+            "groomers"
+          ]
+        }
+      ],
+      "alternates": [
+        {
+          "lift": "tram",
+          "runs": "Chip's Run (upper section)",
+          "terrain": [
+            "groomers"
+          ]
+        },
+        {
+          "lift": "baldy",
+          "runs": "Baldy Express bowls",
+          "terrain": [
+            "bowls"
+          ]
+        },
+        {
+          "lift": "peruvian",
+          "runs": "Peruvian Gulch groomers",
           "terrain": [
             "groomers"
           ]
@@ -913,35 +939,15 @@
       "level": "cruiser",
       "window": "afternoon",
       "ride": "ski",
-      "why": "Focus on easily accessible and well-maintained blue groomers in Gad Valley as light snow continues and temperatures remain mild.",
+      "why": "Focus on sun-softened groomers and easy trees in Gad Valley, staying close to the base for a relaxed finish.",
       "laps": [
         {
-          "lift": "midgad",
-          "runs": "Big Emma",
-          "terrain": [
-            "groomers"
-          ]
-        },
-        {
           "lift": "gadzoom",
-          "runs": "blue groomers under Gadzoom",
+          "runs": "Gadzoom groomers",
           "terrain": [
             "groomers"
-          ]
-        },
-        {
-          "lift": "midgad",
-          "runs": "Lunch Run",
-          "terrain": [
-            "groomers"
-          ]
-        },
-        {
-          "lift": "gadzoom",
-          "runs": "blue groomers under Gadzoom",
-          "terrain": [
-            "groomers"
-          ]
+          ],
+          "note": "Enjoy the soft afternoon snow."
         },
         {
           "lift": "midgad",
@@ -952,21 +958,44 @@
         },
         {
           "lift": "gadzoom",
-          "runs": "blue groomers under Gadzoom",
+          "runs": "Bananas (easy side)",
           "terrain": [
-            "groomers"
+            "groomers",
+            "moguls"
           ]
         },
         {
           "lift": "midgad",
           "runs": "Lunch Run",
           "terrain": [
+            "groomers",
+            "trees"
+          ]
+        },
+        {
+          "lift": "gadzoom",
+          "runs": "Gadzoom groomers",
+          "terrain": [
+            "groomers"
+          ]
+        },
+        {
+          "lift": "midgad",
+          "runs": "Mid-Gad groomers",
+          "terrain": [
             "groomers"
           ]
         },
         {
           "lift": "gadzoom",
-          "runs": "blue groomers under Gadzoom",
+          "runs": "Gadzoom groomers",
+          "terrain": [
+            "groomers"
+          ]
+        },
+        {
+          "lift": "midgad",
+          "runs": "Big Emma",
           "terrain": [
             "groomers"
           ]
@@ -981,17 +1010,17 @@
           ]
         },
         {
-          "lift": "midgad",
-          "runs": "Lunch Run",
+          "lift": "gadzoom",
+          "runs": "groomers under Gadzoom",
           "terrain": [
             "groomers"
           ]
         },
         {
-          "lift": "gadzoom",
-          "runs": "blue groomers under Gadzoom",
+          "lift": "midgad",
+          "runs": "Mid-Gad trees (easy side)",
           "terrain": [
-            "groomers"
+            "trees"
           ]
         }
       ],
@@ -1001,35 +1030,15 @@
       "level": "cruiser",
       "window": "afternoon",
       "ride": "snowboard",
-      "why": "Focus on easily accessible and well-maintained blue groomers in Gad Valley as light snow continues and temperatures remain mild.",
+      "why": "Afternoon plans in Gad Valley prioritize sun-softened groomers and easy terrain, avoiding challenging flats.",
       "laps": [
         {
-          "lift": "midgad",
-          "runs": "Big Emma",
-          "terrain": [
-            "groomers"
-          ]
-        },
-        {
           "lift": "gadzoom",
-          "runs": "blue groomers under Gadzoom",
+          "runs": "Gadzoom groomers",
           "terrain": [
             "groomers"
-          ]
-        },
-        {
-          "lift": "midgad",
-          "runs": "Lunch Run",
-          "terrain": [
-            "groomers"
-          ]
-        },
-        {
-          "lift": "gadzoom",
-          "runs": "blue groomers under Gadzoom",
-          "terrain": [
-            "groomers"
-          ]
+          ],
+          "note": "Enjoy the soft afternoon snow."
         },
         {
           "lift": "midgad",
@@ -1040,21 +1049,44 @@
         },
         {
           "lift": "gadzoom",
-          "runs": "blue groomers under Gadzoom",
+          "runs": "Bananas (easy side)",
           "terrain": [
-            "groomers"
+            "groomers",
+            "moguls"
           ]
         },
         {
           "lift": "midgad",
           "runs": "Lunch Run",
           "terrain": [
+            "groomers",
+            "trees"
+          ]
+        },
+        {
+          "lift": "gadzoom",
+          "runs": "Gadzoom groomers",
+          "terrain": [
+            "groomers"
+          ]
+        },
+        {
+          "lift": "midgad",
+          "runs": "Mid-Gad groomers",
+          "terrain": [
             "groomers"
           ]
         },
         {
           "lift": "gadzoom",
-          "runs": "blue groomers under Gadzoom",
+          "runs": "Gadzoom groomers",
+          "terrain": [
+            "groomers"
+          ]
+        },
+        {
+          "lift": "midgad",
+          "runs": "Big Emma",
           "terrain": [
             "groomers"
           ]
@@ -1069,17 +1101,17 @@
           ]
         },
         {
-          "lift": "midgad",
-          "runs": "Lunch Run",
+          "lift": "gadzoom",
+          "runs": "groomers under Gadzoom",
           "terrain": [
             "groomers"
           ]
         },
         {
-          "lift": "gadzoom",
-          "runs": "blue groomers under Gadzoom",
+          "lift": "midgad",
+          "runs": "Mid-Gad trees (easy side)",
           "terrain": [
-            "groomers"
+            "trees"
           ]
         }
       ],
@@ -1089,326 +1121,412 @@
       "level": "advanced",
       "window": "morning",
       "ride": "ski",
-      "why": "Tackle challenging terrain in Gad Valley, starting with groomed blacks and moving to moguls and trees as early season conditions allow.",
-      "laps": [
-        {
-          "lift": "gadzoom",
-          "runs": "Chip's Run upper",
-          "terrain": [
-            "groomers",
-            "steeps"
-          ]
-        },
-        {
-          "lift": "gadzoom",
-          "runs": "Mark Malu Fork",
-          "terrain": [
-            "moguls",
-            "trees"
-          ]
-        },
-        {
-          "lift": "gad2",
-          "runs": "Gad 2.5",
-          "terrain": [
-            "trees",
-            "moguls"
-          ]
-        },
-        {
-          "lift": "gadzoom",
-          "runs": "Chip's Run upper",
-          "terrain": [
-            "groomers",
-            "steeps"
-          ]
-        },
-        {
-          "lift": "gad2",
-          "runs": "Tiger Tail",
-          "terrain": [
-            "moguls",
-            "trees"
-          ]
-        },
-        {
-          "lift": "gadzoom",
-          "runs": "Mark Malu Fork",
-          "terrain": [
-            "moguls",
-            "trees"
-          ]
-        },
-        {
-          "lift": "gad2",
-          "runs": "Gad 2.5",
-          "terrain": [
-            "trees",
-            "moguls"
-          ]
-        },
-        {
-          "lift": "gadzoom",
-          "runs": "Chip's Run upper",
-          "terrain": [
-            "groomers",
-            "steeps"
-          ]
-        }
-      ],
-      "alternates": [
-        {
-          "lift": "midgad",
-          "runs": "Regulator Traverse to moguls below",
-          "terrain": [
-            "moguls"
-          ]
-        },
-        {
-          "lift": "gadzoom",
-          "runs": "Wilbere Chute",
-          "terrain": [
-            "steeps",
-            "moguls"
-          ]
-        },
-        {
-          "lift": "littlecloud",
-          "runs": "Peruvian Gulch, upper",
-          "terrain": [
-            "steeps",
-            "bowls"
-          ]
-        }
-      ],
-      "source": "model"
-    },
-    {
-      "level": "advanced",
-      "window": "morning",
-      "ride": "snowboard",
-      "why": "Tackle challenging terrain in Gad Valley, starting with groomed blacks and moving to moguls and trees as early season conditions allow.",
-      "laps": [
-        {
-          "lift": "gadzoom",
-          "runs": "Chip's Run upper",
-          "terrain": [
-            "groomers",
-            "steeps"
-          ]
-        },
-        {
-          "lift": "gadzoom",
-          "runs": "Mark Malu Fork",
-          "terrain": [
-            "moguls",
-            "trees"
-          ]
-        },
-        {
-          "lift": "gad2",
-          "runs": "Gad 2.5",
-          "terrain": [
-            "trees",
-            "moguls"
-          ]
-        },
-        {
-          "lift": "gadzoom",
-          "runs": "Chip's Run upper",
-          "terrain": [
-            "groomers",
-            "steeps"
-          ]
-        },
-        {
-          "lift": "gad2",
-          "runs": "Tiger Tail",
-          "terrain": [
-            "moguls",
-            "trees"
-          ]
-        },
-        {
-          "lift": "gadzoom",
-          "runs": "Mark Malu Fork",
-          "terrain": [
-            "moguls",
-            "trees"
-          ]
-        },
-        {
-          "lift": "gad2",
-          "runs": "Gad 2.5",
-          "terrain": [
-            "trees",
-            "moguls"
-          ]
-        },
-        {
-          "lift": "gadzoom",
-          "runs": "Chip's Run upper",
-          "terrain": [
-            "groomers",
-            "steeps"
-          ]
-        }
-      ],
-      "alternates": [
-        {
-          "lift": "midgad",
-          "runs": "Regulator Traverse to moguls below",
-          "terrain": [
-            "moguls"
-          ]
-        },
-        {
-          "lift": "gadzoom",
-          "runs": "Wilbere Chute",
-          "terrain": [
-            "steeps",
-            "moguls"
-          ]
-        },
-        {
-          "lift": "littlecloud",
-          "runs": "Peruvian Gulch, upper",
-          "terrain": [
-            "steeps",
-            "bowls"
-          ]
-        }
-      ],
-      "source": "model"
-    },
-    {
-      "level": "advanced",
-      "window": "midday",
-      "ride": "ski",
-      "why": "Explore the bowls of Mineral Basin as the south-facing snow softens, taking advantage of midday light before potential afternoon flat light.",
+      "why": "Hit the fresh snow on steep groomers and moguls in Peruvian Gulch, taking advantage of firm morning conditions.",
       "laps": [
         {
           "lift": "peruvian",
-          "runs": "Peruvian Gulch groomers",
+          "runs": "Chip's Run (upper section) to Peruvian Gulch steeps",
           "terrain": [
             "groomers",
             "steeps"
-          ]
-        },
-        {
-          "lift": "mineral",
-          "runs": "Mineral Basin groomers",
-          "terrain": [
-            "groomers",
-            "bowls"
-          ]
-        },
-        {
-          "lift": "baldy",
-          "runs": "Baldy Express bowls",
-          "terrain": [
-            "bowls",
-            "steeps"
-          ]
-        },
-        {
-          "lift": "mineral",
-          "runs": "Mineral Basin trees",
-          "terrain": [
-            "trees",
-            "bowls"
-          ]
-        },
-        {
-          "lift": "baldy",
-          "runs": "Baldy Express bowls",
-          "terrain": [
-            "bowls",
-            "steeps"
-          ]
-        },
-        {
-          "lift": "mineral",
-          "runs": "Mineral Basin groomers",
-          "terrain": [
-            "groomers",
-            "bowls"
-          ]
-        },
-        {
-          "lift": "baldy",
-          "runs": "Baldy Express bowls",
-          "terrain": [
-            "bowls",
-            "steeps"
-          ]
+          ],
+          "note": "Warm up on a long, varied run."
         },
         {
           "lift": "peruvian",
-          "runs": "Peruvian Gulch groomers",
-          "terrain": [
-            "groomers",
-            "steeps"
-          ]
-        }
-      ],
-      "alternates": [
-        {
-          "lift": "peruvian",
-          "runs": "Peruvian Gulch moguls",
+          "runs": "Peruvian Gulch moguls (e.g., Primrose Path if open and covered)",
           "terrain": [
             "moguls",
             "steeps"
-          ]
+          ],
+          "note": "Explore early season moguls."
         },
         {
-          "lift": "mineral",
-          "runs": "Mineral Basin trees",
-          "terrain": [
-            "trees",
-            "bowls"
-          ]
-        },
-        {
-          "lift": "baldy",
-          "runs": "Baldy Express steeps",
+          "lift": "tram",
+          "runs": "Upper Cirque Traverse to Peruvian Gulch",
           "terrain": [
             "steeps",
-            "bowls"
-          ]
-        }
-      ],
-      "source": "model"
-    },
-    {
-      "level": "advanced",
-      "window": "midday",
-      "ride": "snowboard",
-      "why": "Explore the bowls of Mineral Basin as the south-facing snow softens, taking advantage of midday light before potential afternoon flat light.",
-      "laps": [
-        {
-          "lift": "peruvian",
-          "runs": "Peruvian Gulch groomers",
-          "terrain": [
-            "groomers",
-            "steeps"
-          ]
-        },
-        {
-          "lift": "mineral",
-          "runs": "Mineral Basin groomers",
-          "terrain": [
-            "groomers",
             "bowls"
           ],
-          "note": "Access Mineral Basin via Peruvian Tunnel conveyor."
+          "note": "Access steeper terrain from the Tram."
         },
         {
-          "lift": "baldy",
-          "runs": "Baldy Express bowls",
+          "lift": "peruvian",
+          "runs": "Peruvian Gulch trees (e.g., Regulator Johnson if covered)",
+          "terrain": [
+            "trees",
+            "steeps"
+          ]
+        },
+        {
+          "lift": "tram",
+          "runs": "Peruvian Gulch steeps",
+          "terrain": [
+            "steeps"
+          ]
+        },
+        {
+          "lift": "peruvian",
+          "runs": "Peruvian Gulch moguls",
+          "terrain": [
+            "moguls",
+            "steeps"
+          ]
+        },
+        {
+          "lift": "tram",
+          "runs": "Peruvian Gulch steeps",
+          "terrain": [
+            "steeps"
+          ]
+        },
+        {
+          "lift": "peruvian",
+          "runs": "Chip's Run (upper section)",
+          "terrain": [
+            "groomers",
+            "steeps"
+          ]
+        }
+      ],
+      "alternates": [
+        {
+          "lift": "peruvian",
+          "runs": "Peruvian Gulch groomers",
+          "terrain": [
+            "groomers",
+            "steeps"
+          ]
+        },
+        {
+          "lift": "tram",
+          "runs": "Great Scott (if covered)",
+          "terrain": [
+            "steeps"
+          ]
+        }
+      ],
+      "source": "model"
+    },
+    {
+      "level": "advanced",
+      "window": "morning",
+      "ride": "snowboard",
+      "why": "Tackle steep groomers and early season moguls in Peruvian Gulch, enjoying fresh snow without significant flats.",
+      "laps": [
+        {
+          "lift": "peruvian",
+          "runs": "Chip's Run (upper section) to Peruvian Gulch steeps",
+          "terrain": [
+            "groomers",
+            "steeps"
+          ],
+          "note": "Warm up on a long, varied run."
+        },
+        {
+          "lift": "peruvian",
+          "runs": "Peruvian Gulch moguls (e.g., Primrose Path if open and covered)",
+          "terrain": [
+            "moguls",
+            "steeps"
+          ],
+          "note": "Explore early season moguls."
+        },
+        {
+          "lift": "tram",
+          "runs": "Upper Cirque Traverse to Peruvian Gulch",
+          "terrain": [
+            "steeps",
+            "bowls"
+          ],
+          "note": "Access steeper terrain from the Tram."
+        },
+        {
+          "lift": "peruvian",
+          "runs": "Peruvian Gulch trees (e.g., Regulator Johnson if covered)",
+          "terrain": [
+            "trees",
+            "steeps"
+          ]
+        },
+        {
+          "lift": "tram",
+          "runs": "Peruvian Gulch steeps",
+          "terrain": [
+            "steeps"
+          ]
+        },
+        {
+          "lift": "peruvian",
+          "runs": "Peruvian Gulch moguls",
+          "terrain": [
+            "moguls",
+            "steeps"
+          ]
+        },
+        {
+          "lift": "tram",
+          "runs": "Peruvian Gulch steeps",
+          "terrain": [
+            "steeps"
+          ]
+        },
+        {
+          "lift": "peruvian",
+          "runs": "Chip's Run (upper section)",
+          "terrain": [
+            "groomers",
+            "steeps"
+          ]
+        }
+      ],
+      "alternates": [
+        {
+          "lift": "peruvian",
+          "runs": "Peruvian Gulch groomers",
+          "terrain": [
+            "groomers",
+            "steeps"
+          ]
+        },
+        {
+          "lift": "tram",
+          "runs": "Great Scott (if covered)",
+          "terrain": [
+            "steeps"
+          ]
+        }
+      ],
+      "source": "model"
+    },
+    {
+      "level": "advanced",
+      "window": "midday",
+      "ride": "ski",
+      "why": "Explore Gad Valley's varied terrain and Little Cloud's bowls as the snow softens, seeking out fresh lines.",
+      "laps": [
+        {
+          "lift": "gadzoom",
+          "runs": "Tiger Tail",
+          "terrain": [
+            "groomers",
+            "steeps"
+          ],
+          "note": "Warm up on a steep groomer."
+        },
+        {
+          "lift": "gadzoom",
+          "runs": "Mark Malu Fork",
+          "terrain": [
+            "moguls",
+            "trees"
+          ]
+        },
+        {
+          "lift": "littlecloud",
+          "runs": "Little Cloud bowls (e.g., Road to Provo)",
           "terrain": [
             "bowls",
             "steeps"
+          ],
+          "note": "Hit the bowls as they soften."
+        },
+        {
+          "lift": "gad2",
+          "runs": "Gad 2 trees (e.g., Wilbere Chute)",
+          "terrain": [
+            "trees",
+            "steeps"
+          ]
+        },
+        {
+          "lift": "littlecloud",
+          "runs": "Little Cloud steeps",
+          "terrain": [
+            "steeps",
+            "bowls"
+          ]
+        },
+        {
+          "lift": "gadzoom",
+          "runs": "Bananas",
+          "terrain": [
+            "moguls"
+          ]
+        },
+        {
+          "lift": "littlecloud",
+          "runs": "Little Cloud bowls",
+          "terrain": [
+            "bowls",
+            "steeps"
+          ]
+        },
+        {
+          "lift": "gadzoom",
+          "runs": "Tiger Tail",
+          "terrain": [
+            "groomers",
+            "steeps"
+          ]
+        }
+      ],
+      "alternates": [
+        {
+          "lift": "midgad",
+          "runs": "Gad Chutes (if covered)",
+          "terrain": [
+            "steeps",
+            "moguls"
+          ]
+        },
+        {
+          "lift": "gad2",
+          "runs": "Gad 2 moguls",
+          "terrain": [
+            "moguls"
+          ]
+        },
+        {
+          "lift": "littlecloud",
+          "runs": "Little Cloud groomers (if available)",
+          "terrain": [
+            "groomers",
+            "steeps"
+          ]
+        }
+      ],
+      "source": "model"
+    },
+    {
+      "level": "advanced",
+      "window": "midday",
+      "ride": "snowboard",
+      "why": "Tackle Gad Valley's steeps and Little Cloud's bowls as the snow softens, finding varied terrain with good flow.",
+      "laps": [
+        {
+          "lift": "gadzoom",
+          "runs": "Tiger Tail",
+          "terrain": [
+            "groomers",
+            "steeps"
+          ],
+          "note": "Warm up on a steep groomer."
+        },
+        {
+          "lift": "gadzoom",
+          "runs": "Mark Malu Fork",
+          "terrain": [
+            "moguls",
+            "trees"
+          ]
+        },
+        {
+          "lift": "littlecloud",
+          "runs": "Little Cloud bowls (e.g., Road to Provo)",
+          "terrain": [
+            "bowls",
+            "steeps"
+          ],
+          "note": "Hit the bowls as they soften."
+        },
+        {
+          "lift": "gad2",
+          "runs": "Gad 2 trees (e.g., Wilbere Chute)",
+          "terrain": [
+            "trees",
+            "steeps"
+          ]
+        },
+        {
+          "lift": "littlecloud",
+          "runs": "Little Cloud steeps",
+          "terrain": [
+            "steeps",
+            "bowls"
+          ]
+        },
+        {
+          "lift": "gadzoom",
+          "runs": "Bananas",
+          "terrain": [
+            "moguls"
+          ]
+        },
+        {
+          "lift": "littlecloud",
+          "runs": "Little Cloud bowls",
+          "terrain": [
+            "bowls",
+            "steeps"
+          ]
+        },
+        {
+          "lift": "gadzoom",
+          "runs": "Tiger Tail",
+          "terrain": [
+            "groomers",
+            "steeps"
+          ]
+        }
+      ],
+      "alternates": [
+        {
+          "lift": "midgad",
+          "runs": "Gad Chutes (if covered)",
+          "terrain": [
+            "steeps",
+            "moguls"
+          ]
+        },
+        {
+          "lift": "gad2",
+          "runs": "Gad 2 moguls",
+          "terrain": [
+            "moguls"
+          ]
+        },
+        {
+          "lift": "littlecloud",
+          "runs": "Little Cloud groomers (if available)",
+          "terrain": [
+            "groomers",
+            "steeps"
+          ]
+        }
+      ],
+      "source": "model"
+    },
+    {
+      "level": "advanced",
+      "window": "afternoon",
+      "ride": "ski",
+      "why": "Capitalize on the sun-softened snow in Mineral Basin and the frontside, ending the day with varied terrain.",
+      "laps": [
+        {
+          "lift": "peruvian",
+          "runs": "Chip's Run (upper section) to Peruvian Gulch steeps",
+          "terrain": [
+            "groomers",
+            "steeps"
+          ],
+          "note": "Start on a long, varied run."
+        },
+        {
+          "lift": "mineral",
+          "runs": "Mineral Basin bowls (e.g., White Diamonds)",
+          "terrain": [
+            "bowls",
+            "steeps"
+          ],
+          "note": "Enjoy the soft afternoon snow in the basin."
+        },
+        {
+          "lift": "baldy",
+          "runs": "Baldy Express steeps",
+          "terrain": [
+            "steeps",
+            "bowls"
           ]
         },
         {
@@ -1417,6 +1535,14 @@
           "terrain": [
             "trees",
             "bowls"
+          ]
+        },
+        {
+          "lift": "peruvian",
+          "runs": "Peruvian Gulch moguls",
+          "terrain": [
+            "moguls",
+            "steeps"
           ]
         },
         {
@@ -1436,29 +1562,70 @@
           ]
         },
         {
-          "lift": "baldy",
-          "runs": "Baldy Express bowls",
-          "terrain": [
-            "bowls",
-            "steeps"
-          ]
-        },
-        {
           "lift": "peruvian",
-          "runs": "Peruvian Gulch groomers",
+          "runs": "Peruvian Gulch steeps",
           "terrain": [
-            "groomers",
             "steeps"
           ]
         }
       ],
       "alternates": [
         {
-          "lift": "peruvian",
-          "runs": "Peruvian Gulch moguls",
+          "lift": "tram",
+          "runs": "The Cirque (if covered)",
           "terrain": [
-            "moguls",
+            "steeps",
+            "bowls"
+          ]
+        },
+        {
+          "lift": "baldy",
+          "runs": "Baldy Chutes (if covered)",
+          "terrain": [
             "steeps"
+          ]
+        },
+        {
+          "lift": "peruvian",
+          "runs": "Silver Fox (if covered)",
+          "terrain": [
+            "steeps",
+            "moguls"
+          ]
+        }
+      ],
+      "source": "model"
+    },
+    {
+      "level": "advanced",
+      "window": "afternoon",
+      "ride": "snowboard",
+      "why": "Maximize the soft afternoon snow in Mineral Basin and frontside steeps, ensuring good flow and a strong finish.",
+      "laps": [
+        {
+          "lift": "peruvian",
+          "runs": "Chip's Run (upper section) to Peruvian Gulch steeps",
+          "terrain": [
+            "groomers",
+            "steeps"
+          ],
+          "note": "Start on a long, varied run."
+        },
+        {
+          "lift": "mineral",
+          "runs": "Mineral Basin bowls (e.g., White Diamonds)",
+          "terrain": [
+            "bowls",
+            "steeps"
+          ],
+          "note": "Enjoy the soft afternoon snow in the basin."
+        },
+        {
+          "lift": "baldy",
+          "runs": "Baldy Express steeps",
+          "terrain": [
+            "steeps",
+            "bowls"
           ]
         },
         {
@@ -1470,207 +1637,59 @@
           ]
         },
         {
+          "lift": "peruvian",
+          "runs": "Peruvian Gulch moguls",
+          "terrain": [
+            "moguls",
+            "steeps"
+          ]
+        },
+        {
           "lift": "baldy",
-          "runs": "Baldy Express steeps",
+          "runs": "Baldy Express bowls",
           "terrain": [
-            "steeps",
+            "bowls",
+            "steeps"
+          ]
+        },
+        {
+          "lift": "mineral",
+          "runs": "Mineral Basin groomers",
+          "terrain": [
+            "groomers",
             "bowls"
           ]
-        }
-      ],
-      "source": "model"
-    },
-    {
-      "level": "advanced",
-      "window": "afternoon",
-      "ride": "ski",
-      "why": "Focus on sheltered advanced terrain in Gad Valley, where snow should be soft and visibility better as light snow continues.",
-      "laps": [
+        },
         {
-          "lift": "gadzoom",
-          "runs": "Chip's Run upper",
+          "lift": "peruvian",
+          "runs": "Peruvian Gulch steeps",
           "terrain": [
-            "groomers",
             "steeps"
-          ]
-        },
-        {
-          "lift": "gad2",
-          "runs": "Gad 2.5",
-          "terrain": [
-            "trees",
-            "moguls"
-          ]
-        },
-        {
-          "lift": "gadzoom",
-          "runs": "Mark Malu Fork",
-          "terrain": [
-            "moguls",
-            "trees"
-          ]
-        },
-        {
-          "lift": "gad2",
-          "runs": "Tiger Tail",
-          "terrain": [
-            "moguls",
-            "trees"
-          ]
-        },
-        {
-          "lift": "gadzoom",
-          "runs": "Chip's Run upper",
-          "terrain": [
-            "groomers",
-            "steeps"
-          ]
-        },
-        {
-          "lift": "gad2",
-          "runs": "Gad 2.5",
-          "terrain": [
-            "trees",
-            "moguls"
-          ]
-        },
-        {
-          "lift": "gadzoom",
-          "runs": "Mark Malu Fork",
-          "terrain": [
-            "moguls",
-            "trees"
-          ]
-        },
-        {
-          "lift": "gad2",
-          "runs": "Tiger Tail",
-          "terrain": [
-            "moguls",
-            "trees"
           ]
         }
       ],
       "alternates": [
         {
-          "lift": "midgad",
-          "runs": "Regulator Traverse to moguls below",
-          "terrain": [
-            "moguls"
-          ]
-        },
-        {
-          "lift": "gadzoom",
-          "runs": "Wilbere Chute",
-          "terrain": [
-            "steeps",
-            "moguls"
-          ]
-        },
-        {
-          "lift": "littlecloud",
-          "runs": "Peruvian Gulch, upper",
+          "lift": "tram",
+          "runs": "The Cirque (if covered)",
           "terrain": [
             "steeps",
             "bowls"
           ]
-        }
-      ],
-      "source": "model"
-    },
-    {
-      "level": "advanced",
-      "window": "afternoon",
-      "ride": "snowboard",
-      "why": "Focus on sheltered advanced terrain in Gad Valley, where snow should be soft and visibility better as light snow continues.",
-      "laps": [
+        },
         {
-          "lift": "gadzoom",
-          "runs": "Chip's Run upper",
+          "lift": "baldy",
+          "runs": "Baldy Chutes (if covered)",
           "terrain": [
-            "groomers",
             "steeps"
           ]
         },
         {
-          "lift": "gad2",
-          "runs": "Gad 2.5",
-          "terrain": [
-            "trees",
-            "moguls"
-          ]
-        },
-        {
-          "lift": "gadzoom",
-          "runs": "Mark Malu Fork",
-          "terrain": [
-            "moguls",
-            "trees"
-          ]
-        },
-        {
-          "lift": "gad2",
-          "runs": "Tiger Tail",
-          "terrain": [
-            "moguls",
-            "trees"
-          ]
-        },
-        {
-          "lift": "gadzoom",
-          "runs": "Chip's Run upper",
-          "terrain": [
-            "groomers",
-            "steeps"
-          ]
-        },
-        {
-          "lift": "gad2",
-          "runs": "Gad 2.5",
-          "terrain": [
-            "trees",
-            "moguls"
-          ]
-        },
-        {
-          "lift": "gadzoom",
-          "runs": "Mark Malu Fork",
-          "terrain": [
-            "moguls",
-            "trees"
-          ]
-        },
-        {
-          "lift": "gad2",
-          "runs": "Tiger Tail",
-          "terrain": [
-            "moguls",
-            "trees"
-          ]
-        }
-      ],
-      "alternates": [
-        {
-          "lift": "midgad",
-          "runs": "Regulator Traverse to moguls below",
-          "terrain": [
-            "moguls"
-          ]
-        },
-        {
-          "lift": "gadzoom",
-          "runs": "Wilbere Chute",
+          "lift": "peruvian",
+          "runs": "Silver Fox (if covered)",
           "terrain": [
             "steeps",
             "moguls"
-          ]
-        },
-        {
-          "lift": "littlecloud",
-          "runs": "Peruvian Gulch, upper",
-          "terrain": [
-            "steeps",
-            "bowls"
           ]
         }
       ],
