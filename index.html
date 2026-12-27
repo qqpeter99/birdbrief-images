@@ -136,9 +136,16 @@
   ]
 }
   </script>
+  <style>
+    /* Phones: enlarge the photo from the top so the Tram cabin sits below the text. */
+    @media (max-width: 560px) {
+      .hero { background-size: auto 119%; background-position: 73% 0; }
+      .hero::before { background: linear-gradient(180deg, rgba(14,24,34,.55) 0%, rgba(14,24,34,.5) 62%, rgba(14,24,34,.1) 80%, rgba(14,24,34,.1) 100%); }
+    }
+  </style>
 </head>
 <body>
-  <div class="announce mono">Snowbird is open <b>·</b> <a href="/snowbird/conditions/" style="color:inherit;">Today's call</a> <b>·</b> Free all 2026–27 season</div>
+  <div class="announce mono">Snowbird is open <b>·</b> <a href="/snowbird/conditions/" style="color:inherit;">Today's call</a></div>
 
   <div class="hero">
     <header>
@@ -156,15 +163,15 @@
     </header>
 
     <div class="hero-body wrap">
-      <div class="hero-tags"><span class="pill mono">Free for the 2026–27 ski and snowboard season</span></div>
-      <h1>Ski and ride smarter.<span class="line2">Every morning, or on demand.</span></h1>
+      <div class="hero-tags"><span class="pill mono">Free for the 2026–27 snow season</span></div>
+      <h1>The right call,<br />every ski day.</h1>
       <div class="resorts" aria-label="Resorts">
         <span class="resort live"><span class="dot"></span>Snowbird <em>Live</em></span>
         <span class="resort soon">Alta <em>Soon</em></span>
         <span class="resort soon">Brighton <em>Soon</em></span>
         <span class="resort soon">Solitude <em>Soon</em></span>
       </div>
-      <p class="lede">SkiCall is a free AI game plan for skiers and snowboarders. It reads the snow, weather, avalanche, canyon road and parking data, then tells you whether to go, where to park and which lifts to lap for your level, so you spend less time deciding and more time on the mountain.</p>
+      <p class="lede" style="text-wrap:balance">Your complete game plan: conditions, where to park and where to lap. Built on AI and a growing knowledge base from real skiers and snowboarders.</p>
     </div>
   </div>
 
@@ -172,7 +179,7 @@
     <div class="wrap">
       <div class="hero-offers">
         <div class="hero-offer" id="subscribe">
-          <div class="mono tag">01 · Daily brief</div>
+          <div class="mono tag">Daily brief</div>
           <h3>Every morning by 7am MT</h3>
           <form class="signup" id="signup">
             <input type="email" name="email" placeholder="you@example.com" required aria-label="Email address" />
@@ -180,13 +187,12 @@
             <div data-turnstile="dark"></div>
           </form>
           <div class="thanks" id="thanks">Thanks! Signups open soon. This is a preview, so your email wasn't saved yet.</div>
-          <p class="fine mono">One email a day · Unsubscribe anytime</p>
+          <p class="fine mono">Unsubscribe anytime</p>
         </div>
         <div class="hero-offer">
-          <div class="mono tag">02 · Ski and ride plan on demand</div>
+          <div class="mono tag">Ski plan on demand</div>
           <h3>Tell us your trip. Get a plan in minutes.</h3>
-          <a class="btn big" href="plan.html">Build my ski and ride plan →</a>
-          <p class="fine mono">Your day, arrival time, level and terrain</p>
+          <a class="btn big" href="plan.html">Build my plan →</a>
         </div>
       </div>
     </div>
@@ -203,9 +209,8 @@
         <h2>I want you to have the best time in the mountains</h2>
         <p class="local-lede">That's my one wish, and it's why SkiCall exists. <b>A local's honest call:</b> I live 30 minutes from these canyons. I used to check six tabs every ski morning. SkiCall checks them for you and tells you straight.</p>
         <ul class="local-points">
-          <li><b>It will tell you to stay home.</b> When it isn't worth the drive, the call is SKIP.</li>
           <li><b>Real numbers, not hype.</b> Snow measured at the mountain, and a forecast that says how far to trust it.</li>
-          <li><b>Plans from people who ski here.</b> Where to park, your first lift and laps for your level, checked by my local crew.</li>
+          <li><b>Plans from people who ski here.</b> Built on local knowledge: where to park, your first lift and the best laps for your level.</li>
           <li><b>Free. No ads. No catch.</b> We don't sell your email, and you can unsubscribe in one click.</li>
         </ul>
         <p class="local-limit">What it can't do: see live lift lines. Always check the lift report at the base.</p>
