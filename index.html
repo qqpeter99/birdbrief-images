@@ -120,7 +120,7 @@
           "name": "What about other resorts?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Snowbird first. Alta, Brighton and Solitude are next if enough of you ask."
+            "text": "Snowbird first. Other resorts may follow if enough of you ask."
           }
         },
         {
@@ -141,6 +141,11 @@
     @media (max-width: 560px) {
       .hero { background-size: auto 119%; background-position: 73% 0; }
       .hero::before { background: linear-gradient(180deg, rgba(14,24,34,.55) 0%, rgba(14,24,34,.5) 62%, rgba(14,24,34,.1) 80%, rgba(14,24,34,.1) 100%); }
+    }
+    /* Small phones: leave 300px for the Cloudflare spam check. */
+    @media (max-width: 392px) {
+      .offers-strip .wrap { padding-left: 14px; padding-right: 14px; }
+      .offers-strip .hero-offer { padding-left: 14px; padding-right: 14px; }
     }
   </style>
 </head>
@@ -164,12 +169,10 @@
 
     <div class="hero-body wrap">
       <div class="hero-tags"><span class="pill mono">Free for the 2026–27 snow season</span></div>
-      <h1>The right call,<br />every ski day.</h1>
+      <h1>The right call<br />every ski day</h1>
       <div class="resorts" aria-label="Resorts">
         <span class="resort live"><span class="dot"></span>Snowbird <em>Live</em></span>
-        <span class="resort soon">Alta <em>Soon</em></span>
-        <span class="resort soon">Brighton <em>Soon</em></span>
-        <span class="resort soon">Solitude <em>Soon</em></span>
+        <span class="resort soon">Other ski resorts <em>Soon</em></span>
       </div>
       <p class="lede" style="text-wrap:balance">Your complete game plan: conditions, where to park and where to lap. Built on AI and a growing knowledge base from real skiers and snowboarders.</p>
     </div>
@@ -222,9 +225,9 @@
   <section id="daily" class="cream">
     <div class="wrap sample-grid">
       <div class="sample-copy">
-        <div class="eyebrow mono">01 · Daily brief</div>
+        <div class="eyebrow mono">Daily brief</div>
         <h2>Every morning, in your inbox</h2>
-        <p class="sub">The call, the conditions and two game plans for the day. Here is a real brief from Fri, Nov 27, 2026, trimmed a little.</p>
+        <p class="sub">The call, the conditions and two game plans for the day. Here is a real powder day brief from Sat, Dec 12, 2026, trimmed a little.</p>
         <ul>
           <li><b>The call</b><span>GO, DECENT or SKIP, and one reason.</span></li>
           <li><b>Conditions and forecast</b><span>Snowfall, base, crowds and the week ahead.</span></li>
@@ -235,34 +238,35 @@
       </div>
 
       <div class="email">
-        <div class="bar mono">SkiCall daily brief: DECENT · Fri, Nov 27</div>
+        <div class="bar mono">SkiCall daily brief: GO · Sat, Dec 12</div>
         <div class="body">
-          <h3>SkiCall · Snowbird - Fri, Nov 27</h3>
-          <p class="call"><span class="badge decent">DECENT</span>Expect firm, variable snow with no new snow in six days and warm temperatures, but light winds will make cruising pleasant.</p>
+          <h3>SkiCall · Snowbird - Sat, Dec 12</h3>
+          <p class="call"><span class="badge go">GO</span>With 7.5 inches of measured new snow and continuous storm snow falling in frigid temperatures around 15F, it is a great afternoon to grab some fresh turns on the front side.</p>
 
           <div class="label mono">1 · Conditions</div>
           <table class="metrics">
-            <tr><td>Snowfall, past 24 hours</td><td>0"</td></tr>
-            <tr><td>Snowfall, past 2 / 3 days</td><td>0" / 0"</td></tr>
-            <tr><td>Base @ 9,170 ft</td><td>22"</td></tr>
-            <tr><td>Temperature @ 9,170 ft</td><td>36°F</td></tr>
-            <tr><td>Crowd estimate</td><td>High (Thanksgiving weekend, Friday)</td></tr>
+            <tr><td>Snowfall, past 24 hours</td><td>7.5"</td></tr>
+            <tr><td>Snowfall, past 2 / 3 days</td><td>7.5" / 7.5"</td></tr>
+            <tr><td>Base @ 9,170 ft</td><td>33.5"</td></tr>
+            <tr><td>Temperature @ 9,170 ft</td><td>11°F</td></tr>
+            <tr><td>Crowd estimate</td><td>Moderate (weekend, 7.5" of new snow)</td></tr>
           </table>
-          <p class="watch">Watch out: moderate avalanche danger, possible flat light under cloud, and strong winds up high even though the base is calm.</p>
+          <p class="watch">Watch out: avalanche danger is considerable today, and an active UDOT traction law requires 4WD, AWD, or chains on vehicles entering Little Cottonwood Canyon.</p>
 
           <div class="label mono">2 · Forecast</div>
+          <figure class="shot">
+            <img src="images/sample/2026-12-12/forecast-chart.png" alt="Six-day forecast bar charts. Snow: 4.3 inches today, 0.4 Sunday, 2.6 Monday, 0.1 Tuesday, then none. Temperature: highs from 9°F today to 30°F Thursday. Wind gusts: 38 mph today, easing to 8 mph by Tuesday." width="720" height="1176" loading="lazy" style="max-width:440px;margin:0 auto;" />
+          </figure>
           <div class="forecast">
-            <p>A storm arrives tonight into Saturday with 1-5" of new snow and strong winds. Tuesday brings another storm, so either could beat today's firm snow.</p>
-            <p>The storm track shifts south into Utah and Colorado through Dec 6, with three main systems. The first brings 50-80 mph gusts.</p>
-            <p class="watch">Watch: Mountain Weather Update 11/27, Meteorologist Chris Tomer (YouTube)</p>
+            <p>Chris Tomer highlights ongoing Northwest flow and lake effect delivering steady waves of snow through the weekend, so ski today and enjoy the fresh blower snow.</p>
           </div>
 
           <div class="label mono">3 · Live conditions</div>
           <div class="cams">
-            <figure class="shot"><figcaption><b>Snow stake</b></figcaption><img src="images/sample/2026-11-27/snow-stake.jpg" alt="Snowbird snow stake camera at dawn, board nearly bare" loading="lazy" /><figcaption>Board swept clean: no new snow overnight.</figcaption></figure>
-            <figure class="shot"><figcaption><b>Peruvian Gulch</b></figcaption><img src="images/sample/2026-11-27/peruvian-gulch.jpg" alt="Peruvian Gulch camera at dawn" loading="lazy" /><figcaption>Good early-season coverage, low light.</figcaption></figure>
-            <figure class="shot"><figcaption><b>Top of Mineral Basin</b></figcaption><img src="images/sample/2026-11-27/top-of-mineral-basin.jpg" alt="Top of Mineral Basin camera" loading="lazy" /><figcaption>Overcast, flat light, full coverage.</figcaption></figure>
-            <figure class="shot"><figcaption><b>SR-210 at White Pine</b></figcaption><img src="images/sample/2026-11-27/udot-sr-210-white-pine-mp-8-7.jpg" alt="UDOT camera on SR-210 at White Pine" loading="lazy" /><figcaption>Canyon road dry, snow on the shoulders.</figcaption></figure>
+            <figure class="shot"><figcaption><b>Snow stake</b></figcaption><img src="images/sample/2026-12-12/snow-stake.jpg" alt="Snowbird snow stake camera before dawn, the board piled with fresh snow" width="1120" height="630" loading="lazy" /><figcaption>Fresh snow piled on the board.</figcaption></figure>
+            <figure class="shot"><figcaption><b>Peruvian Gulch</b></figcaption><img src="images/sample/2026-12-12/peruvian-gulch.jpg" alt="Peruvian Gulch camera before dawn with snow falling" width="1120" height="630" loading="lazy" /><figcaption>Still snowing before dawn.</figcaption></figure>
+            <figure class="shot"><figcaption><b>Top of Mineral Basin</b></figcaption><img src="images/sample/2026-12-12/top-of-mineral-basin.jpg" alt="Top of Mineral Basin camera in the storm, chairlift faintly visible" width="1120" height="630" loading="lazy" /><figcaption>Storm light and low visibility up high.</figcaption></figure>
+            <figure class="shot"><figcaption><b>SR-210 at Alta Bypass</b></figcaption><img src="images/sample/2026-12-12/udot-sr-210-alta-bypass-mp-10-95.jpg" alt="UDOT camera on SR-210 at Alta Bypass, snow-covered road with headlights" width="1120" height="630" loading="lazy" /><figcaption>Snow on the canyon road, early traffic heading up.</figcaption></figure>
           </div>
 
           <div class="label mono">4 · Game plan</div>
@@ -270,31 +274,33 @@
             <div class="plan">
               <b>Plan A: arriving before 1pm</b>
               <ul>
-                <li>Park: Entry 4, free first-come lots by the Cliff Lodge</li>
-                <li>Warm-up: Peruvian Express, Peruvian Gulch groomed blues</li>
-                <li>Lap: Peruvian Express, Chip's Bypass and Who Dunnit</li>
-                <li>Peruvian Tunnel to Mineral Basin</li>
-                <li>Lap Baldy Express: Lupine Loop, then Baldy blues</li>
-                <li>Mineral Basin Express: Junior's Powder Paradise</li>
-                <li>Finish: Hidden Peak, Chip's Run to the front side</li>
+                <li>Park: Entry 1, free first-come spots west of Creekside</li>
+                <li>Warm-up: Gadzoom, Big Emma</li>
+                <li>Lap 2: Gad 2, Gad 2 trees</li>
+                <li>Lap 3: Mid-Gad, Big Emma</li>
+                <li>Lap 4: Gad 2, Bananas and Election glades</li>
+                <li>Lap 5: Gadzoom, Bananas</li>
+                <li>Lap 6: Baby Thunder</li>
+                <li>Lap 7: Wilbere</li>
               </ul>
             </div>
             <div class="plan">
               <b>Plan B: arriving 1pm or later</b>
               <ul>
-                <li>Park: Entry 2 Pond Lot (open to all after 1pm), or Entry 4</li>
-                <li>Warm-up: Peruvian Express, Peruvian Gulch groomed blues</li>
-                <li>Lap: Peruvian Express, Chip's Bypass and Who Dunnit</li>
-                <li>Peruvian Tunnel to Mineral Basin</li>
-                <li>Mineral Basin Express: Junior's Powder Paradise</li>
-                <li>Lap Baldy Express: Lupine Loop, then Baldy blues</li>
-                <li>Finish: Hidden Peak, Chip's Run to the front side</li>
+                <li>Park: Entry 1 Lower Gad Valley Lot (open to all after 1pm), or west of Creekside</li>
+                <li>Warm-up: Gadzoom, Bananas</li>
+                <li>Lap 2: Gad 2, Bananas and Election glades</li>
+                <li>Lap 3: Gad 2, Gad 2 trees</li>
+                <li>Lap 4: Mid-Gad, Big Emma</li>
+                <li>Lap 5: Gadzoom, Big Emma</li>
+                <li>Lap 6: Wilbere</li>
+                <li>Lap 7: Baby Thunder</li>
               </ul>
             </div>
           </div>
           <figure class="shot">
-            <img src="images/sample/2026-11-27/snowbird-route-before.jpg" alt="Plan A drawn on the Snowbird trail map: laps 1-3 on Peruvian Express, 4-5 on Baldy Express, 6-7 on Mineral Basin Express, parking at Entry 4" loading="lazy" />
-            <figcaption>Plan A on the trail map: laps 1-3 on Peruvian Express, 4-5 on Baldy Express, 6-7 on Mineral Basin Express, parked at Entry 4.</figcaption>
+            <img src="images/sample/2026-12-12/snowbird-route-before.jpg" alt="Plan A drawn on the Snowbird trail map: laps 1 and 5 on Gadzoom, 2 and 4 on Gad 2, 3 on Mid-Gad, 6 on Baby Thunder, 7 on Wilbere, parking at Entry 1" width="900" height="838" loading="lazy" />
+            <figcaption>Plan A on the trail map: laps 1 and 5 on Gadzoom, 2 and 4 on Gad 2, 3 on Mid-Gad, 6 on Baby Thunder, 7 on Wilbere, parked at Entry 1.</figcaption>
           </figure>
         </div>
       </div>
@@ -304,7 +310,7 @@
   <section id="ondemand">
     <div class="wrap ondemand-grid">
       <div>
-      <div class="eyebrow mono">02 · Ski and ride plan on demand</div>
+      <div class="eyebrow mono">Ski plan on demand</div>
       <h2>Going soon? Get a plan in minutes.</h2>
       <p class="sub">Tell us when you're going and how you ski. We check the latest conditions and email a plan built for your trip.</p>
       <div class="why steps-list">
@@ -337,7 +343,7 @@
       <details><summary>Does SkiCall work for snowboarders?</summary><p>Yes. The on-demand plan lets you choose ski or snowboard, along with your level, arrival time and the terrain you love.</p></details>
       <details><summary>Where should I park at Snowbird?</summary><p>Every plan names a lot for your arrival time and a backup. Free lots are first come, and reserved and preferred lots open to everyone at 1pm if spots remain. Live lot availability isn't published, so we always name a backup.</p></details>
       <details><summary>How long does an on-demand plan take?</summary><p>A few minutes after you submit the form. The plan arrives by email with where to park, your first lift, a warm-up and your laps in order.</p></details>
-      <details><summary>What about other resorts?</summary><p>Snowbird first. Alta, Brighton and Solitude are next if enough of you ask.</p></details>
+      <details><summary>What about other resorts?</summary><p>Snowbird first. Other resorts may follow if enough of you ask.</p></details>
       <details><summary>What do you do with my email?</summary><p>We only use it to send your brief. No selling, no sharing, and every email has a one-click unsubscribe.</p></details>
     </div>
   </section>
