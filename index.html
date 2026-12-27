@@ -31,7 +31,7 @@
   <link rel="icon" href="favicon.svg" type="image/svg+xml" />
   <link rel="icon" href="favicon.ico" sizes="48x48" />
   <link rel="apple-touch-icon" href="apple-touch-icon.png" />
-  <link rel="stylesheet" href="styles.css?v=18" />
+  <link rel="stylesheet" href="styles.css?v=19" />
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -156,14 +156,24 @@
     <header>
       <div class="wrap">
         <a class="logo" href="#"><img class="logo-mark" src="logo-mark.svg" alt="" width="34" height="34" />Ski<span>Call</span></a>
-        <nav class="mono">
-          <a href="#why">Why</a>
-          <a href="#faq">FAQ</a>
+        <nav class="mono quick" aria-label="Shortcuts">
+        <a href="/about.html">Why</a>
+        <a href="/snowbird/conditions/">Today's call</a>
+        <a class="wide" href="/#faq">FAQ</a>
+        <a class="nav-btn" href="/#daily">Daily brief</a>
+        <a class="nav-btn" href="/plan.html">On-demand plan</a>
+      </nav>
+      <details class="menu">
+        <summary aria-label="Menu"><span class="bars" aria-hidden="true"></span></summary>
+        <nav class="mono" aria-label="Main">
+          <a href="/" aria-current="page">Home</a>
+          <a href="/about.html">Why SkiCall</a>
           <a href="/snowbird/conditions/">Today's call</a>
-          <a href="about.html">About</a>
-          <a class="nav-btn" href="#daily">Daily brief</a>
-          <a class="nav-btn" href="plan.html">On-demand plan</a>
+          <a href="/#faq">FAQ</a>
+          <a class="nav-btn" href="/#daily">Daily brief</a>
+          <a class="nav-btn" href="/plan.html">On-demand plan</a>
         </nav>
+      </details>
       </div>
     </header>
 
@@ -318,7 +328,7 @@
         <div><div class="n mono">Step 2</div><h4>We build your plan</h4><p>Our AI checks the latest snow, weather, avalanche, road and parking data for that day and matches the terrain to your level.</p></div>
         <div><div class="n mono">Step 3</div><h4>It lands in your inbox</h4><p>Where to park, your first lift, a warm-up, laps in order and when to head down, in a few minutes.</p></div>
       </div>
-      <p style="margin-top:36px;"><a class="btn big" href="plan.html">Build my ski and ride plan →</a></p>
+      <p style="margin-top:36px;"><a class="btn big" href="plan.html">Build my plan →</a></p>
       </div>
     </div>
   </section>
@@ -350,7 +360,7 @@
 
   <section class="closer">
     <div class="wrap">
-      <div class="eyebrow mono">Opening day is Wed, Nov 25</div>
+      <div class="eyebrow mono">Snowbird is open</div>
       <h2>Be on the <em>first chair</em> with a plan.</h2>
       <p class="sub" style="margin:0 auto 28px;color:rgba(255,255,255,.75);">Both free all 2026–27 season.</p>
       <div class="closer-ctas">
@@ -370,5 +380,6 @@
 
   <script src="config.js?v=4"></script>
   <script src="app.js?v=4"></script>
+  <script src="menu.js?v=1"></script>
 </body>
 </html>

@@ -28,7 +28,7 @@
   <link rel="icon" href="favicon.svg" type="image/svg+xml" />
   <link rel="icon" href="favicon.ico" sizes="48x48" />
   <link rel="apple-touch-icon" href="apple-touch-icon.png" />
-  <link rel="stylesheet" href="styles.css?v=18" />
+  <link rel="stylesheet" href="styles.css?v=19" />
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -57,13 +57,24 @@
   <header class="solid">
     <div class="wrap">
       <a class="logo" href="index.html"><img class="logo-mark" src="logo-mark.svg" alt="" width="34" height="34" />Ski<span>Call</span></a>
-      <nav class="mono">
-        <a href="index.html#why">Why</a>
+      <nav class="mono quick" aria-label="Shortcuts">
+        <a href="/about.html">Why</a>
         <a href="/snowbird/conditions/">Today's call</a>
-        <a href="about.html">About</a>
-        <a class="nav-btn" href="index.html#daily">Daily brief</a>
-        <a class="nav-btn" href="plan.html">On-demand plan</a>
+        <a class="wide" href="/#faq">FAQ</a>
+        <a class="nav-btn" href="/#daily">Daily brief</a>
+        <a class="nav-btn" href="/plan.html" aria-current="page">On-demand plan</a>
       </nav>
+      <details class="menu">
+        <summary aria-label="Menu"><span class="bars" aria-hidden="true"></span></summary>
+        <nav class="mono" aria-label="Main">
+          <a href="/">Home</a>
+          <a href="/about.html">Why SkiCall</a>
+          <a href="/snowbird/conditions/">Today's call</a>
+          <a href="/#faq">FAQ</a>
+          <a class="nav-btn" href="/#daily">Daily brief</a>
+          <a class="nav-btn" href="/plan.html" aria-current="page">On-demand plan</a>
+        </nav>
+      </details>
     </div>
   </header>
   <div class="plan-banner" role="img" aria-label="Snowy peaks above a cloud inversion at Snowbird"></div>
@@ -71,7 +82,7 @@
   <main class="wrap plan-wrap">
     <div class="eyebrow mono">Ski and ride plan on demand</div>
     <h1 class="plan-title">Build your ski and ride plan</h1>
-    <div class="resort-line"><span class="resort live on-light"><span class="dot"></span>Snowbird, Utah</span><span class="soon-note">Alta, Brighton and Solitude coming soon</span></div>
+    <div class="resort-line"><span class="resort live on-light"><span class="dot"></span>Snowbird, Utah</span><span class="soon-note">Other ski resorts coming soon</span></div>
     <p class="sub">Answer a few quick questions. Our AI checks the latest snow, weather, avalanche, road and parking data and emails your free ski or snowboard plan in a few minutes, so you spend more of your day on snow.</p>
 
     <form id="plan" class="plan-form" novalidate>
@@ -166,5 +177,6 @@
 
   <script src="config.js?v=4"></script>
   <script src="app.js?v=4"></script>
+  <script src="menu.js?v=1"></script>
 </body>
 </html>

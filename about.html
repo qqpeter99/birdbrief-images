@@ -24,7 +24,7 @@
   <link rel="icon" href="favicon.svg" type="image/svg+xml" />
   <link rel="icon" href="favicon.ico" sizes="48x48" />
   <link rel="apple-touch-icon" href="apple-touch-icon.png" />
-  <link rel="stylesheet" href="styles.css?v=18" />
+  <link rel="stylesheet" href="styles.css?v=19" />
   <style>
     .ab-hero { position: relative; min-height: min(68vh, 600px); display: flex; align-items: flex-end; color: #fff;
       background: linear-gradient(90deg, rgba(14,24,34,.55) 0%, rgba(14,24,34,.2) 55%, rgba(14,24,34,0) 80%), linear-gradient(180deg, rgba(14,24,34,0) 25%, rgba(14,24,34,.8) 100%), url("images/about/bluebird-ridge.jpg") center 40% / cover no-repeat; }
@@ -99,19 +99,30 @@
   <header class="solid">
     <div class="wrap">
       <a class="logo" href="index.html"><img class="logo-mark" src="logo-mark.svg" alt="" width="34" height="34" />Ski<span>Call</span></a>
-      <nav class="mono">
-        <a href="index.html#why">Why</a>
+      <nav class="mono quick" aria-label="Shortcuts">
+        <a href="/about.html" aria-current="page">Why</a>
         <a href="/snowbird/conditions/">Today's call</a>
-        <a href="about.html" aria-current="page">About</a>
-        <a class="nav-btn" href="index.html#daily">Daily brief</a>
-        <a class="nav-btn" href="plan.html">On-demand plan</a>
+        <a class="wide" href="/#faq">FAQ</a>
+        <a class="nav-btn" href="/#daily">Daily brief</a>
+        <a class="nav-btn" href="/plan.html">On-demand plan</a>
       </nav>
+      <details class="menu">
+        <summary aria-label="Menu"><span class="bars" aria-hidden="true"></span></summary>
+        <nav class="mono" aria-label="Main">
+          <a href="/">Home</a>
+          <a href="/about.html" aria-current="page">Why SkiCall</a>
+          <a href="/snowbird/conditions/">Today's call</a>
+          <a href="/#faq">FAQ</a>
+          <a class="nav-btn" href="/#daily">Daily brief</a>
+          <a class="nav-btn" href="/plan.html">On-demand plan</a>
+        </nav>
+      </details>
     </div>
   </header>
 
   <section class="ab-hero" role="img" aria-label="Bluebird day above the Cottonwood Canyons, fresh corduroy and snowy ridges to the horizon">
     <div class="wrap">
-      <div class="eyebrow mono">About SkiCall</div>
+      <div class="eyebrow mono">Why SkiCall</div>
       <h1>Made in the Cottonwoods</h1>
       <p>A free, community-driven ski and snowboard game plan from a local who lives within 30 minutes of Snowbird, Alta, Brighton and Solitude.</p>
     </div>
@@ -156,7 +167,7 @@
       <div>
         <h2>Built with the local community</h2>
         <p>I ski with a local crew of skiers and snowboarders. They try every new plan and tell me when it's wrong.</p>
-        <p>SkiCall keeps growing with what we learn on the mountain: local knowledge, ski and snowboard tips, the stashes and the timing. It all goes back to the community, for free. Snowbird is live; Alta, Brighton and Solitude are next.</p>
+        <p>SkiCall keeps growing with what we learn on the mountain: local knowledge, ski and snowboard tips, the stashes and the timing. It all goes back to the community, for free. Snowbird is live; other ski resorts are coming soon.</p>
       </div>
       <div class="pair">
         <figure><img src="images/about/chairlift.jpg" alt="Riding a chairlift up through snow-covered pines" width="1200" height="837" loading="lazy" /></figure>
@@ -197,5 +208,6 @@
       a.href = 'mailto:' + addr + '?subject=' + encodeURIComponent('SkiCall feedback');
     })();
   </script>
+  <script src="menu.js?v=1"></script>
 </body>
 </html>

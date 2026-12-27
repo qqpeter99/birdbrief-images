@@ -11,13 +11,30 @@
   <link rel="icon" href="favicon.svg" type="image/svg+xml" />
   <link rel="icon" href="favicon.ico" sizes="48x48" />
   <link rel="apple-touch-icon" href="apple-touch-icon.png" />
-  <link rel="stylesheet" href="styles.css?v=18" />
+  <link rel="stylesheet" href="styles.css?v=19" />
 </head>
 <body>
   <header class="solid">
     <div class="wrap">
       <a class="logo" href="index.html"><img class="logo-mark" src="logo-mark.svg" alt="" width="34" height="34" />Ski<span>Call</span></a>
-      <nav class="mono"><a class="nav-btn ghost" href="index.html">Home</a></nav>
+      <nav class="mono quick" aria-label="Shortcuts">
+        <a href="/about.html">Why</a>
+        <a href="/snowbird/conditions/">Today's call</a>
+        <a class="wide" href="/#faq">FAQ</a>
+        <a class="nav-btn" href="/#daily">Daily brief</a>
+        <a class="nav-btn" href="/plan.html">On-demand plan</a>
+      </nav>
+      <details class="menu">
+        <summary aria-label="Menu"><span class="bars" aria-hidden="true"></span></summary>
+        <nav class="mono" aria-label="Main">
+          <a href="/">Home</a>
+          <a href="/about.html">Why SkiCall</a>
+          <a href="/snowbird/conditions/">Today's call</a>
+          <a href="/#faq">FAQ</a>
+          <a class="nav-btn" href="/#daily">Daily brief</a>
+          <a class="nav-btn" href="/plan.html">On-demand plan</a>
+        </nav>
+      </details>
     </div>
   </header>
 
@@ -36,5 +53,6 @@
       <a href="index.html">Home</a>
     </div>
   </footer>
+  <script src="menu.js?v=1"></script>
 </body>
 </html>
